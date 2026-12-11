@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skycommerce · Gerente de Operaciones como servicio para ecommerce y pymes en Chile</title>
-<meta name="claude:search" content="Sitio web de Skycommerce, un servicio de gerente de operaciones (COO) por suscripción para ecommerce y pymes en Chile. Muestra planes con precios, plan de adopción de 12 semanas, playbooks operacionales, tablero de 16 KPIs, preguntas frecuentes y formulario de contacto. Diseño claro, blanco y azul.">
-<meta name="description" content="Un gerente de operaciones por suscripción para tu ecommerce: inventario, cobranza, logística, atención y tablero de control.">
+<meta name="claude:search" content="Sitio web de Skycommerce, un servicio de gerente de operaciones (COO) por suscripción para ecommerce y pymes en Chile. Muestra señales de una operación desordenada, planes con precios desde, plan de 12 semanas, playbooks, tablero de 16 KPIs, el gerente a cargo, preguntas frecuentes y formulario de contacto. Diseño claro, blanco y azul.">
+<meta name="description" content="Tu ecommerce vende. Nosotros ordenamos todo lo que pasa después. Un COO senior y un analista ordenan inventario, caja, despacho y atención en 12 semanas.">
 <meta name="theme-color" content="#F6F8FB">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -169,7 +169,6 @@
   input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid transparent;font:inherit;font-size:.95rem;color:var(--ink);background:#fff}
   input:focus,select:focus,textarea:focus{outline:2px solid var(--blue-m)}
   a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue-m);outline-offset:2px}
-  .hp{position:absolute;left:-9999px}
   .msg{display:none;background:#fff;color:var(--ink);border-radius:10px;padding:12px 14px;font-size:.92rem}
   .msg.show{display:block}
   textarea{min-height:84px;resize:vertical}
@@ -182,22 +181,41 @@
   .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
   .foot p{max-width:520px}
   .notice{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.82rem}
+
+  /* mejoras dic 2026 */
+  .quote{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;font-size:1rem;position:relative}
+  .quote:before{content:"\201C";display:block;font-size:2.4rem;line-height:.8;color:var(--blue);font-weight:800;margin-bottom:6px}
+  .signal-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:26px;background:var(--blue-l);border-radius:var(--r);padding:18px 22px}
+  .signal-cta p{font-weight:700;color:var(--blue-d)}
+  .now{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+  .vp{background:var(--blue-d);color:#fff;border-radius:20px;padding:36px;margin-bottom:28px}
+  .vp h2{color:#fff}.vp p{color:#CFE0FF;max-width:820px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:900px){.grid4{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.grid4,.now{grid-template-columns:1fr}}
+  .for{font-size:.92rem;color:var(--muted);margin-bottom:6px}
+  .result{margin-top:12px;font-size:.88rem;color:var(--blue-d);font-weight:600}
+  .team{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:2.4rem;display:grid;place-items:center}
+  @media(max-width:560px){.team{grid-template-columns:1fr}}
+  .foot nav a{color:var(--blue);text-decoration:underline}
+  .slogan{font-weight:700;color:var(--ink);margin-top:6px}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce <span class="beta">BETA</span></a>
+    <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce</a>
     <nav class="links">
-      <a href="#oportunidad">Oportunidad</a>
-      <a href="#problema">Problema</a>
+      <a href="#senales">Señales</a>
+      <a href="#por-que-ahora">Por qué ahora</a>
       <a href="#planes">Planes</a>
       <a href="#como-funciona">Cómo funciona</a>
-      <a href="#playbooks">Playbooks</a>
+      <a href="#equipo">Equipo</a>
       <a href="#faq">Preguntas</a>
     </nav>
-    <a class="btn btn-p" href="#contacto">Agenda un diagnóstico</a>
+    <a class="btn btn-p" href="#contacto">Agenda 30 minutos</a>
   </div>
 </header>
 
@@ -206,104 +224,121 @@
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">Gerente de Operaciones como servicio</span>
-      <h1>El gerente de operaciones que tu ecommerce <span>necesita, por suscripción.</span></h1>
-      <p class="lead">Ordenamos inventario, cobranza, logística, atención y métricas de tu pyme, con un COO senior y un analista que trabajan contigo semana a semana.</p>
+      <h1>Tu ecommerce vende. <span>Nosotros ordenamos todo lo que pasa después.</span></h1>
+      <p class="lead">Un COO senior y un analista se suman a tu equipo para controlar inventario, caja, despacho y atención. Tú vuelves a pensar en crecer; nosotros llevamos el día a día con un tablero de 16 KPIs.</p>
       <div class="cta">
-        <a class="btn btn-p" href="#contacto">Agenda un diagnóstico</a>
-        <a class="btn btn-s" href="#planes">Ver planes</a>
+        <a class="btn btn-p" href="#contacto">Agenda una conversación de 30 minutos</a>
+        <a class="btn btn-s" href="#planes">Ver planes y precios</a>
       </div>
-      <p class="fine">Auditoría en 2 semanas · Contratos de 6 a 12 meses · Para ecommerce y pymes en Chile</p>
+      <p class="fine">Respuesta en 24 horas hábiles · Sin cambiar tus sistemas · Para ecommerce y pymes en Chile</p>
     </div>
     <aside class="panel">
-      <h3>Qué incluye el servicio</h3>
+      <h3>Lo que cambia en tu operación</h3>
       <ul>
-        <li><span class="tick">✓</span><span><b>Playbooks por vertical:</b> 6 manuales operacionales listos para aplicar.</span></li>
-        <li><span class="tick">✓</span><span><b>Tablero de 16 KPIs</b> con revisión semanal y mensual.</span></li>
-        <li><span class="tick">✓</span><span><b>Plan de adopción de 12 semanas</b> hasta que tu operación sea autónoma.</span></li>
-        <li><span class="tick">✓</span><span><b>Protocolo de incidentes</b> con respuesta de 24, 48 y 72 horas.</span></li>
+        <li><span class="tick">✓</span><span><b>Menos quiebres de stock.</b> Punto de reorden por producto y alertas antes de quedarte sin lo que más se vende.</span></li>
+        <li><span class="tick">✓</span><span><b>Caja que ves venir.</b> Proyección semanal de flujo y cobranza con seguimiento.</span></li>
+        <li><span class="tick">✓</span><span><b>Un tablero que miras cada mañana.</b> 16 KPIs de ventas, inventario, logística y finanzas.</span></li>
+        <li><span class="tick">✓</span><span><b>Incidentes con protocolo.</b> Niveles N1 a N3, con responsable y tiempo de respuesta.</span></li>
       </ul>
     </aside>
   </div>
 </section>
 
-<!-- OPORTUNIDAD -->
-<section id="oportunidad" class="white">
+<!-- SEÑALES -->
+<section id="senales" class="white">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Oportunidad</span>
-      <h2>Crecer online exige operaciones ordenadas</h2>
-      <p class="lead">El ecommerce chileno crece, pero muchas pymes se quedan en el camino por problemas de operación, no de demanda.</p>
+      <span class="eyebrow">Señales</span>
+      <h2>Señales de que tu operación tocó techo</h2>
+      <p class="lead">Frases que reconocen muchos dueños de tiendas online en Chile.</p>
     </div>
-    <div class="stats">
-      <div class="stat"><b>US$10.600 M</b><span>ventas online proyectadas para Chile en 2026</span></div>
-      <div class="stat"><b>+12,2%</b><span>crecimiento real acumulado del comercio electrónico 2026</span></div>
-      <div class="stat"><b>1,2 M</b><span>micro, pequeñas y medianas empresas en Chile (98,5% del total)</span></div>
-      <div class="stat"><b>84,1%</b><span>de las liquidaciones empresariales de enero–agosto 2026 fueron micro y pequeñas</span></div>
+    <div class="grid3">
+      <div class="quote">Vendo, pero se me acaba el stock de lo que más sale.</div>
+      <div class="quote">Facturo bien y aun así me falta caja a fin de mes.</div>
+      <div class="quote">Cada despacho es una sorpresa: atrasos, devoluciones, costos que suben.</div>
+      <div class="quote">Todo pasa por mí y no tengo tiempo para pensar en crecer.</div>
+      <div class="quote">Decido por intuición porque no tengo los números a mano.</div>
+      <div class="quote">Me entero del problema cuando el cliente ya reclamó.</div>
     </div>
-    <p class="src">Fuentes: Cámara de Comercio de Santiago (oct. 2026), Ministerio de Economía, Superir.</p>
+    <div class="signal-cta"><p>Si te viste en dos o más, conversemos.</p><a class="btn btn-p" href="#contacto">Agenda 30 minutos</a></div>
   </div>
 </section>
 
-<!-- PROBLEMA -->
-<section id="problema">
+<!-- POR QUÉ AHORA -->
+<section id="por-que-ahora">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">El problema</span>
-      <h2>Las pymes con potencial se traban en la operación</h2>
-      <p class="lead">Seis dolores que vemos una y otra vez en tiendas online en Chile.</p>
+      <span class="eyebrow">Por qué ahora</span>
+      <h2>Vender ya no es el problema. Sostener la operación sí.</h2>
+      <p class="lead">El ecommerce en Chile crece 12,2% real en 2026, pero el 84,1% de las liquidaciones de empresas entre enero y agosto fueron micro y pequeñas.</p>
     </div>
-    <div class="grid3">
-      <div class="card"><div class="num">1</div><h3>Quiebres de stock</h3><p>Pierden ventas por no tener el producto disponible en el momento correcto.</p></div>
-      <div class="card"><div class="num">2</div><h3>Flujo de caja impredecible</h3><p>No saben cuánto entra ni cuándo, y financian inventario con deuda cara.</p></div>
-      <div class="card"><div class="num">3</div><h3>Logística sin control</h3><p>Devoluciones sin proceso, transportistas sin acuerdo y costos crecientes.</p></div>
-      <div class="card"><div class="num">4</div><h3>Sin tiempo para decidir</h3><p>El dueño opera todo y no puede pensar en crecer ni optimizar.</p></div>
-      <div class="card"><div class="num">5</div><h3>Sin tablero de control</h3><p>Las decisiones se toman por intuición, sin KPIs ni datos en tiempo real.</p></div>
-      <div class="card"><div class="num">6</div><h3>Atención reactiva</h3><p>Resuelven los problemas cuando ya explotaron, sin protocolo ni SLA.</p></div>
+    <div class="now">
+      <div class="stat"><b>+12,2%</b><span>crecimiento real del comercio electrónico en Chile en 2026 · Fuente: Cámara de Comercio de Santiago (oct. 2026)</span></div>
+      <div class="stat"><b>84,1%</b><span>de las liquidaciones de empresas entre enero y agosto de 2026 fueron micro y pequeñas · Fuente: Superir</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPUESTA Y DIFERENCIADORES -->
+<section id="propuesta" class="white">
+  <div class="wrap">
+    <div class="vp">
+      <h2>La operación de tu ecommerce en orden en 12 semanas, sin contratar un gerente de planta</h2>
+      <p>Para dueños de ecommerce y pymes en Chile que venden más de lo que su operación aguanta. Un COO senior y un analista ordenan inventario, caja, despacho y atención en 12 semanas, con playbooks probados y un tablero de 16 KPIs. A diferencia de una consultoría, no entregamos un informe y nos vamos: operamos contigo semana a semana. A diferencia de contratar un gerente, pagas solo lo que tu etapa necesita.</p>
+    </div>
+    <div class="grid4">
+      <div class="card"><div class="num">1</div><h3>Seniority a fracción del costo</h3><p>Un gerente con experiencia, sin sueldo fijo, finiquito ni meses de búsqueda.</p></div>
+      <div class="card"><div class="num">2</div><h3>Método, no horas</h3><p>Seis playbooks con pasos y KPIs, más un plan de 12 semanas con fases claras.</p></div>
+      <div class="card"><div class="num">3</div><h3>Se queda en tu empresa</h3><p>Playbooks y tablero quedan instalados; la fase “Ritmo propio” deja a tu equipo operando.</p></div>
+      <div class="card"><div class="num">4</div><h3>Sin cambiar tus sistemas</h3><p>Trabajamos sobre tu Shopify, ERP o planillas actuales.</p></div>
     </div>
   </div>
 </section>
 
 <!-- PLANES -->
-<section id="planes" class="white">
+<section id="planes">
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow">Planes</span>
-      <h2>Elige cómo quieres partir</h2>
+      <h2>Para quién es cada plan y desde cuánto</h2>
       <p class="lead">Un gerente de operaciones por suscripción. Empieza con un diagnóstico y escala a tu ritmo.</p>
     </div>
     <div class="plans">
       <div class="plan">
         <span class="kind">Entrada</span>
         <h3>Diagnóstico</h3>
-        <div class="price">Pago único<small>Valor a cotizar</small></div>
+        <p class="for">Para saber exactamente dónde se te escapa la plata y el tiempo.</p>
+        <div class="price">Pago único<small>Valor según el tamaño de tu operación</small></div>
         <ul>
           <li>Auditoría en 2 semanas</li>
           <li>Tablero de KPIs inicial</li>
           <li>Plan de 90 días</li>
           <li>Brecha operacional documentada</li>
         </ul>
-        <a class="btn btn-s" href="#contacto">Cotizar diagnóstico</a>
+        <a class="btn btn-s" href="#contacto">Quiero un diagnóstico</a>
       </div>
       <div class="plan pop">
         <span class="tag">MÁS POPULAR</span>
         <span class="kind">Recurrente</span>
         <h3>COO Growth</h3>
-        <div class="price">$1,2 – 2,5 MM<small>CLP por mes</small></div>
+        <p class="for">Para pymes que ya venden de forma constante y donde el dueño opera todo.</p>
+        <div class="price">Desde $1.200.000<small>+ IVA al mes</small></div>
         <ul>
           <li>Reunión semanal de operaciones</li>
           <li>Gestión de proveedores y 3PL</li>
           <li>Planificación simple de demanda</li>
           <li>Control de costos mensual</li>
-          <li>Tablero de KPIs mensual</li>
+          <li>Tablero diario y revisión mensual</li>
         </ul>
         <a class="btn btn-p" href="#contacto">Quiero COO Growth</a>
       </div>
       <div class="plan">
         <span class="kind">Full service</span>
         <h3>COO Scale</h3>
-        <div class="price">$3 – 6 MM<small>CLP por mes</small></div>
+        <p class="for">Para operaciones con bodega, equipo propio y temporadas altas.</p>
+        <div class="price">Desde $3.000.000<small>+ IVA al mes</small></div>
         <ul>
-          <li>Todo lo del plan Growth</li>
+          <li>Todo lo de Growth, más:</li>
           <li>Logística y fulfillment</li>
           <li>Gestión de temporada alta</li>
           <li>Supervisión del equipo operativo</li>
@@ -312,17 +347,17 @@
         <a class="btn btn-s" href="#contacto">Quiero COO Scale</a>
       </div>
     </div>
-    <p class="plan-note">Playbooks por vertical · Un COO senior con un analista cada 5–8 clientes · Contratos de 6 a 12 meses</p>
+    <p class="plan-note">El valor final se confirma tras la conversación inicial · Un COO senior con un analista · Contratos de 6 a 12 meses</p>
   </div>
 </section>
 
 <!-- COMO FUNCIONA -->
-<section id="como-funciona">
+<section id="como-funciona" class="white">
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Cómo funciona</span>
-      <h2>De la firma del contrato a una operación autónoma</h2>
-      <p class="lead">Un plan de adopción de 12 semanas que convierte a tu negocio en un operador de ecommerce ordenado, predecible y escalable.</p>
+      <h2>Qué tienes al final de cada fase</h2>
+      <p class="lead">Un plan de 12 semanas para que tu operación quede ordenada, predecible y en manos de tu equipo.</p>
     </div>
     <div class="timeline"><i></i><i></i><i></i></div>
     <div class="tl-lbl"><span>Semanas 1–3</span><span>Semanas 4–8</span><span>Semanas 9–12</span></div>
@@ -330,52 +365,51 @@
       <div class="card phase">
         <div class="wk">Fase 1 · Semanas 1–3</div>
         <h3>Encendido</h3>
-        <p>Conocemos tu negocio a fondo y fijamos las bases de trabajo.</p>
+        <p>Medimos todo y apagamos los incendios urgentes.</p>
         <ul>
           <li>Diagnóstico y accesos a tus plataformas</li>
           <li>Auditoría de inventario, cartera y órdenes</li>
           <li>Plan de 90 días y kick-off</li>
         </ul>
-        <div class="out"><b>Entregable:</b> brecha documentada, tablero inicial y plan de 90 días firmado.</div>
+        <div class="out"><b>Terminas con:</b> tu tablero funcionando.</div>
       </div>
       <div class="card phase">
         <div class="wk">Fase 2 · Semanas 4–8</div>
         <h3>Operación asistida</h3>
-        <p>Implantamos los 6 playbooks y consolidamos el ritmo operacional.</p>
+        <p>Implementamos los playbooks junto a tu equipo.</p>
         <ul>
           <li>Inventario y producción</li>
           <li>Cobranza y finanzas</li>
           <li>Logística y 3PL</li>
           <li>Atención al cliente</li>
-          <li>Tablero 100% operativo (16 KPIs)</li>
+          <li>Tablero diario con los 16 KPIs</li>
         </ul>
-        <div class="out"><b>Entregable:</b> playbooks en marcha y primera revisión mensual formal.</div>
+        <div class="out"><b>Terminas con:</b> inventario y cobranza corriendo con proceso.</div>
       </div>
       <div class="card phase">
         <div class="wk">Fase 3 · Semanas 9–12</div>
         <h3>Ritmo propio</h3>
-        <p>Tu equipo opera con autonomía; el COO asesora y detecta oportunidades de escala.</p>
+        <p>Tu equipo opera con los playbooks y nosotros supervisamos.</p>
         <ul>
-          <li>Conteos, cobranza y despacho en manos del cliente</li>
+          <li>Conteos, cobranza y despacho en manos de tu equipo</li>
           <li>Reunión semanal de 60 min con el COO</li>
           <li>Sesión de renovación en la semana 12</li>
         </ul>
-        <div class="out"><b>Entregable:</b> cliente autónomo, renovación y propuesta de escala.</div>
+        <div class="out"><b>Terminas con:</b> una operación que no depende de ti para todo.</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- PLAYBOOKS -->
-<section id="playbooks" class="white">
+<section id="playbooks">
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Playbooks</span>
-      <h2>Los 6 manuales operacionales de Skycommerce</h2>
-      <p class="lead">Cada playbook define el objetivo, los pasos estándar, los KPIs y las herramientas recomendadas para ese proceso.</p>
+      <h2>Seis manuales que se quedan en tu empresa</h2>
+      <p class="lead">Cada playbook es un manual con pasos, responsables, KPIs y herramientas. Queda en tu empresa, incluso si después dejas el servicio.</p>
     </div>
     <div class="pb-list">
-
       <details class="pb">
         <summary><div class="num">1</div><div><strong>Control de inventario</strong><em>Vender sin quiebres y sin capital inmovilizado.</em></div></summary>
         <div class="pb-body">
@@ -387,6 +421,7 @@
             <li>Liquidar el stock sin movimiento después de 90 días</li></ol></div>
           <div><h4>KPIs</h4><ul><li>Rotación de inventario</li><li>Cobertura en días</li><li>Quiebres de stock (%)</li><li>Exactitud de inventario</li><li>Capital inmovilizado</li></ul></div>
           <div class="tools"><b>Herramientas:</b> ERP/Shopify → Google Sheets · Novastock · Inventario físico cíclico</div>
+          <div class="result" style="grid-column:1/-1">Resultado: Menos quiebres y menos capital parado en bodega.</div>
         </div>
       </details>
 
@@ -401,6 +436,7 @@
             <li>Escalar en orden: llamada → carta formal → cobranza o factoring</li></ol></div>
           <div><h4>KPIs</h4><ul><li>Días de cobro (DSO)</li><li>Cartera vencida (%)</li><li>Tasa de recuperación</li><li>Concentración por cliente</li><li>Caja proyectada a 13 semanas</li></ul></div>
           <div class="tools"><b>Herramientas:</b> Buk/Nubox · Facturación electrónica SII · Fintoc · Factoring.cl</div>
+          <div class="result" style="grid-column:1/-1">Resultado: Cobras a tiempo y ves la caja de las próximas 13 semanas.</div>
         </div>
       </details>
 
@@ -416,6 +452,7 @@
             <li>Comparar plan y real, y ajustar el ciclo siguiente</li></ol></div>
           <div><h4>KPIs</h4><ul><li>Precisión del pronóstico</li><li>Cumplimiento del plan</li><li>Plazo de entrega de proveedores</li><li>Costo por unidad</li><li>Merma (%)</li></ul></div>
           <div class="tools"><b>Herramientas:</b> Google Sheets MPS · Trello por lote · Meet mensual S&amp;OP · Proveedor alterno documentado</div>
+          <div class="result" style="grid-column:1/-1">Resultado: Compras y produces lo que se vende, también en CyberDay y Black Friday.</div>
         </div>
       </details>
 
@@ -431,6 +468,7 @@
             <li>Revisar cada mes el costo por kg y los incidentes por transportista</li></ol></div>
           <div><h4>KPIs</h4><ul><li>% entregas a tiempo (OTD)</li><li>Costo por envío (CLP/kg)</li><li>Tasa de devolución (%)</li><li>Incidentes por transportista</li><li>NPS de entrega</li></ul></div>
           <div class="tools"><b>Herramientas:</b> Shipit · Beetrack · Starken / Chilexpress / 3PL · Shopify Fulfillment</div>
+          <div class="result" style="grid-column:1/-1">Resultado: Despachos a tiempo, a menor costo y con menos reclamos.</div>
         </div>
       </details>
 
@@ -446,27 +484,28 @@
             <li>Registrar cada caso y analizar el top-5 mensual para eliminar la causa raíz</li></ol></div>
           <div><h4>KPIs</h4><ul><li>Tiempo de primera respuesta</li><li>Tiempo de resolución</li><li>CSAT</li><li>Tasa de reclamos (%)</li><li>Recompra post-reclamo</li></ul></div>
           <div class="tools"><b>Herramientas:</b> Zendesk / Freshdesk · Tidio (chat) · Redes sociales unificadas · Google Forms para registro</div>
+          <div class="result" style="grid-column:1/-1">Resultado: Reclamos resueltos en menos de 24 horas y clientes que vuelven a comprar.</div>
         </div>
       </details>
 
       <details class="pb">
         <summary><div class="num">6</div><div><strong>Tablero de control operacional</strong><em>Tomar decisiones con datos, no con intuición.</em></div></summary>
         <div class="pb-body" style="grid-template-columns:1fr">
-          <div>Dashboard diario automático, revisión semanal contigo e informe mensual con tendencias. Son 16 indicadores clave en 4 áreas (ver más abajo).</div>
+          <div>Tablero diario automático, revisión semanal contigo e informe mensual con tendencias. Son 16 indicadores clave en 4 áreas (ver más abajo).</div>
+          <div class="result" style="grid-column:1/-1">Resultado: Decisiones con datos, no con intuición.</div>
         </div>
       </details>
-
     </div>
   </div>
 </section>
 
 <!-- TABLERO -->
-<section>
+<section class="white">
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Tablero</span>
       <h2>16 indicadores para decidir con datos</h2>
-      <p class="lead">Dashboard diario automático, revisión semanal con el cliente e informe mensual con tendencias.</p>
+      <p class="lead">Tablero diario automático, revisión semanal contigo e informe mensual con tendencias.</p>
     </div>
     <div class="kpis">
       <div class="kpi"><h3>Ventas</h3><ul><li>GMV semanal</li><li>Ticket promedio</li><li>Tasa de conversión</li><li>Nuevos vs. recurrentes</li></ul></div>
@@ -508,6 +547,23 @@
   </div>
 </section>
 
+<!-- EQUIPO -->
+<section id="equipo" class="white">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Equipo</span>
+      <h2>Quién será tu gerente</h2>
+    </div>
+    <div class="card team">
+      <div class="avatar" aria-hidden="true">JP</div>
+      <div>
+        <h3>José Luis Pineda · COO senior</h3>
+        <p>Ingeniero civil industrial con más de 25 años en tecnología y operaciones en Chile y Latinoamérica, con paso por IBM, Oracle, TCS y HP. Lidera cada cuenta junto a un analista de operaciones dedicado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap">
@@ -516,13 +572,15 @@
       <h2>Lo que suelen preguntarnos</h2>
     </div>
     <div class="faq">
-      <details><summary>¿Cómo parto?</summary><p>Con un diagnóstico de 2 semanas: auditamos tu operación, armamos un tablero inicial de KPIs y te entregamos un plan de 90 días con las brechas documentadas.</p></details>
-      <details><summary>¿Quién trabaja con mi empresa?</summary><p>Un COO senior apoyado por un analista. Cada equipo atiende entre 5 y 8 clientes, así que tienes atención dedicada sin pagar un gerente a tiempo completo.</p></details>
-      <details><summary>¿Cuánto dura el contrato?</summary><p>Los contratos son de 6 a 12 meses. En el mes 3 revisamos la madurez, en el mes 6 evaluamos el contrato y en el mes 12 renovamos con metas actualizadas.</p></details>
-      <details><summary>¿Cuánto cuesta?</summary><p>COO Growth va de $1,2 a $2,5 millones de pesos al mes y COO Scale de $3 a $6 millones, según el tamaño y la complejidad de tu operación. El diagnóstico es un pago único que cotizamos caso a caso.</p></details>
+      <details><summary>¿Cómo empiezo?</summary><p>Con una conversación de 30 minutos, sin costo. Si hace sentido, partimos con un diagnóstico de 2 semanas: auditamos tu operación, armamos un tablero inicial de KPIs y te entregamos un plan de 90 días con las brechas documentadas.</p></details>
+      <details><summary>¿Quiénes trabajan con mi empresa?</summary><p>José Luis Pineda, COO senior con más de 25 años en operaciones, junto a un analista de operaciones. Tienes un gerente con experiencia sin pagar uno a tiempo completo.</p></details>
+      <details><summary>¿Hay permanencia mínima?</summary><p>Los contratos de COO Growth y COO Scale son de 6 a 12 meses. En el mes 3 revisamos la madurez, en el mes 6 evaluamos el contrato y en el mes 12 renovamos con metas actualizadas.</p></details>
+      <details><summary>¿Cuánto cuesta y qué incluye el precio?</summary><p>COO Growth parte desde $1.200.000 + IVA al mes y COO Scale desde $3.000.000 + IVA al mes. Incluye al COO senior y al analista, los playbooks, el tablero de 16 KPIs y las revisiones semanales, mensuales y trimestrales. El diagnóstico es un pago único según el tamaño de tu operación. El valor final se confirma tras la conversación inicial.</p></details>
+      <details><summary>¿En qué se diferencia de contratar un gerente o una consultora?</summary><p>A diferencia de una consultoría, no entregamos un informe y nos vamos: operamos contigo semana a semana. A diferencia de contratar un gerente, no pagas sueldo fijo ni finiquito, no pierdes meses buscando y pagas solo lo que tu etapa necesita.</p></details>
+      <details><summary>¿Con qué tipo de empresas trabajan?</summary><p>Con ecommerce y pymes en Chile que venden más de lo que su operación aguanta: el dueño opera todo, hay quiebres de stock, la caja aprieta o los despachos se complican.</p></details>
       <details><summary>¿Tengo que cambiar mis sistemas?</summary><p>No necesariamente. Trabajamos con lo que ya usas (ERP, Shopify, planillas) y recomendamos herramientas solo donde hay una brecha concreta.</p></details>
       <details><summary>¿Qué pasa si hay un incidente grave?</summary><p>Tiene un protocolo propio: los incidentes graves (N3) se resuelven en menos de 72 horas con el COO senior y el dueño, y se documentan con un postmortem escrito.</p></details>
-      <details><summary>¿Cuándo mi operación funciona sola?</summary><p>El plan de adopción dura 12 semanas. Al final de la fase 3 tu equipo ejecuta los rituales diarios y el COO se enfoca en asesorar y detectar oportunidades de escala.</p></details>
+      <details><summary>¿En cuánto tiempo mi equipo puede operar sin ustedes?</summary><p>El plan dura 12 semanas. Al final de la fase 3, “Ritmo propio”, tu equipo ejecuta los rituales diarios con los playbooks y el COO se enfoca en supervisar y detectar oportunidades de escala.</p></details>
     </div>
   </div>
 </section>
@@ -532,23 +590,26 @@
   <div class="wrap">
     <div class="contact">
       <div>
-        <h2>Agenda tu diagnóstico</h2>
-        <p>Cuéntanos sobre tu ecommerce y te contactamos para coordinar una primera conversación.</p>
+        <h2>Cuéntanos de tu operación y te respondemos en 24 horas hábiles</h2>
+        <p>Una conversación de 30 minutos, sin costo, para ver si podemos ayudarte.</p>
       </div>
-      <form id="f" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <form id="f" name="contacto" method="POST" data-netlify="true" netlify-honeypot="_gotcha">
         <input type="hidden" name="form-name" value="contacto">
-        <p class="hp"><label>No completar <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <input name="nombre" placeholder="Tu nombre" required>
-        <input name="email" type="email" placeholder="Correo" required>
-        <input name="empresa" placeholder="Empresa o tienda online">
-        <select name="plan">
-          <option>Quiero un diagnóstico</option>
-          <option>COO Growth</option>
-          <option>COO Scale</option>
-          <option>Otra consulta</option>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <input name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+        <input name="email" type="email" placeholder="Correo" autocomplete="email" required>
+        <input name="whatsapp" type="tel" placeholder="WhatsApp (ej. +56 9 1234 5678)" autocomplete="tel">
+        <input name="empresa" placeholder="Empresa" autocomplete="organization">
+        <input name="sitio_web" placeholder="Sitio web de tu tienda" autocomplete="url">
+        <select name="ventas_mes" aria-label="Pedidos o ventas al mes">
+          <option value="">Pedidos o ventas al mes</option>
+          <option>Menos de 300 pedidos al mes</option>
+          <option>300 a 1.000 pedidos al mes</option>
+          <option>1.000 a 5.000 pedidos al mes</option>
+          <option>Más de 5.000 pedidos al mes</option>
         </select>
-        <textarea name="msg" placeholder="¿Cuál es tu mayor dolor operacional hoy?"></textarea>
-        <button class="btn btn-p" type="submit">Enviar solicitud</button>
+        <textarea name="dolor" placeholder="¿Cuál es tu principal dolor operacional hoy?"></textarea>
+        <button class="btn btn-p" type="submit">Quiero conversar</button>
         <div class="msg" id="msg" role="status"></div>
       </form>
     </div>
@@ -559,12 +620,17 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce <span class="beta">BETA</span></a>
-        <p style="margin-top:8px">Gerente de Operaciones como servicio para ecommerce y pymes en Chile.</p>
+        <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce</a>
+        <p class="slogan">Operación en orden. Tú, a crecer.</p>
+        <p>Gerente de Operaciones como servicio para ecommerce y pymes en Chile.</p>
       </div>
-      <div>© 2026 Skycommerce</div>
+      <div>
+        <p>Escríbenos: <a href="mailto:skycommercechile@gmail.com" style="color:var(--blue)">skycommercechile@gmail.com</a></p>
+        <nav style="margin-top:6px"><a href="privacidad.html">Política de privacidad</a></nav>
+        <p style="margin-top:8px">© 2026 Skycommerce</p>
+      </div>
     </div>
-    <p class="notice">Versión beta: los contenidos y valores pueden ajustarse. Los precios son referenciales en pesos chilenos (CLP) y se confirman en la cotización.</p>
+    <p class="notice">Precios referenciales en pesos chilenos (CLP) + IVA. El valor final se confirma en la cotización.</p>
   </div>
 </footer>
 
@@ -581,13 +647,13 @@
       btn.disabled=true;
       var data=new FormData(f), req;
       if(FORMSPREE_ID){
-        data.delete("form-name"); data.delete("bot-field");
+        data.delete("form-name");
         req=fetch("https://formspree.io/f/"+FORMSPREE_ID,{method:"POST",headers:{"Accept":"application/json"},body:data});
       } else {
         req=fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()});
       }
       req.then(function(r){ if(!r.ok) throw new Error(r.status);
-          msg.textContent="¡Gracias! Recibimos tu solicitud y te contactaremos pronto."; f.reset(); })
+          var n=(f.nombre.value||"").trim(); msg.textContent="Gracias"+(n?", "+n:"")+". Te escribiremos en menos de 24 horas hábiles."; f.reset(); })
         .catch(function(){
           msg.textContent="No pudimos enviar el formulario desde esta vista previa. En el sitio publicado funcionará automáticamente."; })
         .finally(function(){ msg.classList.add("show"); btn.disabled=false; });
