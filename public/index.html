@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skycommerce · Gerente de Operaciones como servicio para ecommerce y pymes en Chile</title>
-<meta name="claude:search" content="Sitio web de Skycommerce, gerente de operaciones por suscripción para ecommerce y pymes en Chile. Muestra lo que se ordena antes y después de cada venta, cómo funciona en tres pasos, planes con precios desde, preguntas frecuentes, un chat de preguntas rápidas, botón de WhatsApp y formulario de contacto. Estilo claro, tarjetas blancas con sombra suave sobre fondo gris, azul de marca.">
+<meta name="claude:search" content="Sitio web de Skycommerce, gerente de operaciones por suscripción para ecommerce y pymes en Chile. Muestra lo que se ordena antes y después de cada venta, resultados de ejemplo con un gráfico de cascada del margen, clientes, cómo funciona en tres pasos, planes con precios desde, preguntas frecuentes, un chat de preguntas rápidas, botón de WhatsApp y formulario de contacto. Estilo claro, tarjetas blancas con sombra suave sobre fondo gris, azul de marca.">
 <meta name="description" content="Tu ecommerce vende. Nosotros ordenamos lo que pasa antes y después de cada venta: stock, caja, despacho y atención. Gerente de operaciones por suscripción en Chile.">
 <meta name="theme-color" content="#F0F2F5">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -159,6 +159,40 @@
   .chips a{background:var(--wa);color:#073B1C;border-radius:99px;padding:8px 12px;font-size:.84rem;font-weight:700}
   @media(max-width:520px){.fab{right:14px;width:52px;height:52px}.fab.chat{bottom:78px}.chat-box{right:14px;bottom:140px}}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* clientes */
+  .clients{display:flex;align-items:center;justify-content:center;gap:10px 32px;flex-wrap:wrap;margin-top:36px;padding-top:22px;border-top:1px solid var(--line);color:#8A8D91}
+  .clients .lg{white-space:nowrap}
+  .clients small{font-size:.82rem;font-weight:600}
+  .clients .lg{font-weight:700;font-size:1.05rem;letter-spacing:.01em;filter:grayscale(1);opacity:.75}
+  .clients .lg.serif{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.15rem}
+  .lg-img{height:44px;width:auto;display:block;opacity:.85}
+  .imp .logos .lg-img{height:36px}
+
+  /* impacto */
+  .kpis5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  .imp{text-align:left}
+  .imp b{display:block;font-size:2rem;line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:10px 0 6px;white-space:nowrap}
+  .imp b.down{color:var(--green)}.imp b.up{color:var(--blue)}
+  .imp h3{font-size:.95rem}
+  .imp p{font-size:.86rem}
+  .imp .ic{width:34px;height:34px}
+  .imp .logos{display:flex;align-items:center;gap:14px;margin-top:10px}
+  .wf{margin-top:18px;display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center}
+  .wf-fig{position:relative;height:320px}
+  .wf-fig svg{position:absolute;inset:0;width:100%;height:100%}
+  .wf-side h3{font-size:1.15rem;margin-bottom:8px}
+  .wf-side ul{list-style:none;display:grid;gap:8px;margin-top:12px}
+  .wf-side li{display:flex;gap:10px;font-size:.93rem;color:var(--muted)}
+  .wf-side li b{color:var(--ink);min-width:74px;text-align:right;white-space:nowrap}
+  .disc{font-size:.82rem;color:var(--muted);margin-top:12px}
+  .model{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+  .model div{background:var(--bg);border-radius:10px;padding:14px 16px;font-size:.93rem}
+  .model b{display:block;margin-bottom:2px}
+  @media(max-width:980px){.kpis5{grid-template-columns:repeat(3,1fr)}}
+  @media(max-width:860px){.wf{grid-template-columns:1fr}}
+  @media(max-width:640px){.kpis5{grid-template-columns:1fr 1fr}.model{grid-template-columns:1fr}.imp b{font-size:1.6rem}}
+  @media(max-width:380px){.kpis5{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -178,6 +212,7 @@
   <div class="wrap nav">
     <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce</a>
     <nav class="links">
+      <a href="#impacto">Resultados</a>
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#planes">Planes</a>
       <a href="#faq">Preguntas</a>
@@ -191,7 +226,7 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Tu ecommerce vende. <span>Nosotros ordenamos lo que pasa antes y después de cada venta.</span></h1>
-      <p class="lead">Antes: stock, compras y caja. Después: despacho, cobranza y atención. Un gerente de operaciones con experiencia se suma a tu equipo, por una mensualidad.</p>
+      <p class="lead">Tu equipo de operaciones como servicio integral: del stock al cliente.</p>
       <div class="cta">
         <a class="btn btn-p" href="#contacto">Agenda una conversación de 30 minutos</a>
         <a class="btn btn-wa js-wa" href="https://wa.me/56947314722" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escríbenos por WhatsApp</a>
@@ -218,6 +253,13 @@
       </div>
     </div>
   </div>
+  <div class="wrap">
+    <div class="clients" aria-label="Empresas que trabajan con Skycommerce">
+        <small>Ya trabajan con nosotros</small>
+        <img class="lg-img" src="img/logo-la-chascona.png" alt="La Chascona Cosmetics" width="77" height="44">
+        <img class="lg-img" src="img/logo-el-cacho-de-la-abuela.png" alt="El cacho de la abuela" width="52" height="44">
+      </div>
+  </div>
 </section>
 
 <section id="senales" style="padding-top:24px">
@@ -235,7 +277,40 @@
   </div>
 </section>
 
-<section id="como-funciona" style="background:#fff">
+
+<section id="impacto" style="background:#fff">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Lo que gana tu empresa</h2>
+      <p class="lead">Así se ve una operación ordenada en números, después de 12 semanas. Cifras de ejemplo para un cliente tipo.</p>
+    </div>
+    <div class="kpis5">
+      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic g"><svg><use href="#i-box"/></svg></span><b class="down">−80%</b><h3>Quiebres de stock</h3><p>Inventario con alertas y punto de reorden automático por producto.</p></div>
+      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic b"><svg><use href="#i-cash"/></svg></span><b class="up">+35%</b><h3>Margen operacional</h3><p>Ajustamos el modelo de negocio: qué vender, a qué costo y con qué stock.</p></div>
+      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic a"><svg><use href="#i-alert"/></svg></span><b class="down">−50%</b><h3>Errores y reclamos</h3><p>Corregimos las fallas de la operación con procesos simples y responsables claros.</p></div>
+      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic b"><svg><use href="#i-truck"/></svg></span><b class="up">95%</b><h3>Entregas a tiempo</h3><p>Seguimiento de cada pedido y de la cadena logística, de la bodega al cliente.</p></div>
+      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic g"><svg><use href="#i-user"/></svg></span><b class="up">+2</b><h3>Clientes activos</h3><div class="logos"><img class="lg-img" src="img/logo-la-chascona.png" alt="La Chascona Cosmetics" width="63" height="36"><img class="lg-img" src="img/logo-el-cacho-de-la-abuela.png" alt="El cacho de la abuela" width="43" height="36"></div></div>
+    </div>
+
+    <div class="card wf" style="box-shadow:var(--sh2);margin-top:20px">
+      <div class="wf-fig" id="wfFig" role="img" aria-label="Gráfico de cascada: el margen mensual pasa de 10,0 a 13,5 millones"><svg id="wf"></svg></div>
+      <div class="wf-side">
+        <h3>Cómo se paga el servicio</h3>
+        <p style="color:var(--muted);font-size:.95rem">Ejemplo de una tienda que vende $50 millones al mes. El orden en la operación deja más margen que lo que cuesta la mensualidad.</p>
+        <ul id="wfList"></ul>
+        <p class="disc">Ejemplo ilustrativo en millones de pesos al mes, basado en un cliente tipo. Los resultados de cada empresa dependen de su punto de partida.</p>
+      </div>
+    </div>
+
+    <div class="model">
+      <div><b>Pagas una mensualidad</b>Desde $1.200.000 + IVA, sin sueldo fijo ni finiquito.</div>
+      <div><b>Tienes un gerente con experiencia</b>Más un analista, desde la primera semana.</div>
+      <div><b>Se paga con lo que mejora</b>Menos quiebres, menos costos y más margen cada mes.</div>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
   <div class="wrap">
     <div class="sec-head">
       <h2>Cómo funciona</h2>
@@ -403,6 +478,40 @@
     btn.addEventListener("click",function(){ toggle(!box.classList.contains("open")); });
     document.getElementById("chatClose").addEventListener("click",function(){ toggle(false); btn.focus(); });
     document.addEventListener("keydown",function(e){ if(e.key==="Escape" && box.classList.contains("open")){ toggle(false); btn.focus(); } });
+  })();
+
+
+  // Gráfico de cascada (ejemplo ilustrativo, millones CLP al mes)
+  (function(){
+    var D=[["Margen actual",10.0,"t"],["Menos quiebres de stock",2.4,"d"],["Menos liquidaciones",0.8,"d"],["Despacho más barato",0.9,"d"],["Menos devoluciones",0.6,"d"],["Mensualidad Skycommerce",-1.2,"d"],["Margen nuevo",13.5,"t"]];
+    var fig=document.getElementById("wfFig"), svg=document.getElementById("wf"), list=document.getElementById("wfList");
+    function fmt(v){return (v>0?"+":v<0?"−":"")+"$"+Math.abs(v).toFixed(1).replace(".",",")+" MM";}
+    list.innerHTML="";
+    D.forEach(function(d){var li=document.createElement("li");var b=document.createElement("b");b.textContent=d[2]==="t"?fmt(d[1]).replace("+",""):fmt(d[1]);if(d[1]<0)b.style.color="var(--red)";else if(d[2]==="d")b.style.color="var(--green)";li.appendChild(b);li.appendChild(document.createTextNode(d[0]));list.appendChild(li);});
+    var short=["Actual","Quiebres","Liquidac.","Despacho","Devoluc.","Mensualidad","Nuevo"], tiny=["Actual","Quieb.","Liq.","Desp.","Dev.","Mens.","Nuevo"];
+    function draw(){
+      var W=fig.clientWidth,H=fig.clientHeight; if(!W) return;
+      var narrow=W<520, top=26, bottom=narrow?44:40, left=8, right=8;
+      var max=14.5, n=D.length, gw=(W-left-right)/n, bw=Math.min(56,gw*0.62);
+      var y=function(v){return top+(H-top-bottom)*(1-v/max);};
+      var out="", run=0;
+      out+='<line x1="'+left+'" x2="'+(W-right)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="#DADDE1"/>';
+      D.forEach(function(d,i){
+        var x=left+gw*i+(gw-bw)/2, a,b,col;
+        if(d[2]==="t"){a=0;b=d[1];run=d[1];col=i===0?"#9DB4F0":"#1D4ED8";}
+        else{a=run;b=run+d[1];run=b;col=d[1]<0?"#DC2626":"#16A34A";}
+        var y1=y(Math.max(a,b)),y2=y(Math.min(a,b));
+        out+='<rect x="'+x.toFixed(1)+'" y="'+y1.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+Math.max(2,y2-y1).toFixed(1)+'" rx="4" fill="'+col+'"/>';
+        if(i<n-1){var nx=left+gw*(i+1)+(gw-bw)/2;out+='<line x1="'+(x+bw).toFixed(1)+'" x2="'+nx.toFixed(1)+'" y1="'+y(run).toFixed(1)+'" y2="'+y(run).toFixed(1)+'" stroke="#B0B3B8" stroke-dasharray="3 3"/>';}
+        var lab=d[2]==="t"?("$"+d[1].toFixed(1).replace(".",",")):((d[1]>0?"+":"−")+Math.abs(d[1]).toFixed(1).replace(".",","));
+        out+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(y1-7).toFixed(1)+'" text-anchor="middle" font-size="'+(narrow?11:13)+'" font-weight="700" fill="#1C1E21">'+lab+'</text>';
+        var nm=W<420?tiny[i]:short[i];
+        out+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-bottom+18)+'" text-anchor="middle" font-size="'+(narrow?10:12)+'" fill="#65676B">'+nm+'</text>';
+      });
+      svg.setAttribute("viewBox","0 0 "+W+" "+H);
+      svg.innerHTML=out;
+    }
+    var ro=new ResizeObserver(draw); ro.observe(fig); draw();
   })();
 
   // Formulario de contacto (Formspree; si FORMSPREE_ID queda vacío, usa Netlify Forms)
