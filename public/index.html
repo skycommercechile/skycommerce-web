@@ -4,615 +4,337 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skycommerce · Gerente de Operaciones como servicio para ecommerce y pymes en Chile</title>
-<meta name="claude:search" content="Sitio web de Skycommerce, un servicio de gerente de operaciones (COO) por suscripción para ecommerce y pymes en Chile. Muestra señales de una operación desordenada, planes con precios desde, plan de 12 semanas, playbooks, tablero de 16 KPIs, el gerente a cargo, preguntas frecuentes y formulario de contacto. Diseño claro, blanco y azul.">
-<meta name="description" content="Tu ecommerce vende. Nosotros ordenamos todo lo que pasa después. Un COO senior y un analista ordenan inventario, caja, despacho y atención en 12 semanas.">
-<meta name="theme-color" content="#F6F8FB">
+<meta name="claude:search" content="Sitio web de Skycommerce, gerente de operaciones por suscripción para ecommerce y pymes en Chile. Muestra lo que se ordena antes y después de cada venta, cómo funciona en tres pasos, planes con precios desde, preguntas frecuentes, un chat de preguntas rápidas, botón de WhatsApp y formulario de contacto. Estilo claro, tarjetas blancas con sombra suave sobre fondo gris, azul de marca.">
+<meta name="description" content="Tu ecommerce vende. Nosotros ordenamos lo que pasa antes y después de cada venta: stock, caja, despacho y atención. Gerente de operaciones por suscripción en Chile.">
+<meta name="theme-color" content="#F0F2F5">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Skycommerce · Gerente de Operaciones como servicio">
-<meta property="og:description" content="Un gerente de operaciones por suscripción para tu ecommerce en Chile.">
+<meta property="og:title" content="Skycommerce · Lo que pasa antes y después de cada venta">
+<meta property="og:description" content="Gerente de operaciones por suscripción para ecommerce y pymes en Chile.">
 <meta property="og:image" content="img/logo-skycommerce.png">
 <style>
   :root{
-    --blue:#1D4ED8; --blue-d:#1E3A8A; --blue-l:#EAF1FF; --blue-m:#BFD3FF;
-    --ink:#0F172A; --muted:#475569; --line:#E2E8F0; --bg:#F6F8FB; --white:#fff;
-    --r:14px;
+    --blue:#1D4ED8; --blue-d:#1E3A8A; --blue-l:#E7EFFF;
+    --green:#16A34A; --green-l:#E3F6EA; --wa:#25D366;
+    --amber:#B45309; --amber-l:#FEF3C7;
+    --red:#B91C1C; --red-l:#FDE8E8;
+    --ink:#1C1E21; --muted:#65676B; --line:#DADDE1; --bg:#F0F2F5; --white:#fff;
+    --r:12px;
+    --sh:0 1px 2px rgba(0,0,0,.1),0 2px 8px rgba(0,0,0,.05);
+    --sh2:0 2px 4px rgba(0,0,0,.08),0 10px 24px rgba(0,0,0,.08);
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-  section{padding:72px 0}
-  .white{background:var(--white)}
-  h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;letter-spacing:-.02em}
-  h2{font-size:clamp(1.55rem,3.2vw,2.1rem);line-height:1.2;letter-spacing:-.015em;margin-bottom:10px}
-  h3{font-size:1.05rem;margin-bottom:6px}
-  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
-  .lead{color:var(--muted);font-size:1.08rem;max-width:640px}
-  .sec-head{margin-bottom:36px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  h1{font-size:clamp(2rem,4.8vw,3rem);line-height:1.1;letter-spacing:-.02em}
+  h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;letter-spacing:-.015em;margin-bottom:8px}
+  h3{font-size:1.05rem;margin-bottom:4px}
+  .lead{color:var(--muted);font-size:1.08rem;max-width:600px}
+  .sec-head{margin-bottom:28px}
   .center{text-align:center}.center .lead{margin:0 auto}
+  .card{background:var(--white);border-radius:var(--r);box-shadow:var(--sh);padding:22px}
+  .card p{color:var(--muted);font-size:.95rem}
 
-  /* buttons */
-  .btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:1.5px solid var(--blue);cursor:pointer;transition:.15s;font-family:inherit}
-  .btn-p{background:var(--blue);color:#fff}.btn-p:hover{background:var(--blue-d);border-color:var(--blue-d)}
-  .btn-s{background:#fff;color:var(--blue)}.btn-s:hover{background:var(--blue-l)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:8px;font-weight:600;font-size:.95rem;border:0;cursor:pointer;transition:background .15s,box-shadow .15s;font-family:inherit}
+  .btn-p{background:var(--blue);color:#fff;box-shadow:0 1px 2px rgba(29,78,216,.3)}.btn-p:hover{background:var(--blue-d)}
+  .btn-s{background:#E4E6EB;color:var(--ink)}.btn-s:hover{background:#D8DADF}
+  .btn-wa{background:var(--wa);color:#073B1C}.btn-wa:hover{background:#1FBE5A}
+  .btn svg{width:18px;height:18px;flex:none}
+  a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #93B4FF;outline-offset:2px}
 
   /* nav */
-  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+  header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
   .logo{font-weight:800;font-size:1.2rem;color:var(--blue-d);display:flex;align-items:center;gap:8px}
   .logo img{width:30px;height:30px;display:block;flex:none}
-  .beta{font-size:.65rem;font-weight:700;letter-spacing:.06em;background:var(--blue-l);color:var(--blue);padding:2px 7px;border-radius:99px}
-  .links{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
-  .links a:hover{color:var(--blue)}
-  .nav .btn{padding:8px 16px;font-size:.88rem}
-  @media(max-width:860px){.links{display:none}}
-  .nav .btn{white-space:nowrap}
-  @media(max-width:420px){.nav .beta{display:none}.nav .btn{padding:8px 12px;font-size:.82rem}}
+  .links{display:flex;gap:6px;font-size:.93rem;color:var(--muted)}
+  .links a{padding:8px 12px;border-radius:8px}.links a:hover{background:var(--bg);color:var(--ink)}
+  .nav .btn{min-height:38px;padding:8px 14px;font-size:.88rem;white-space:nowrap}
+  @media(max-width:820px){.links{display:none}}
+  @media(max-width:400px){.nav .btn{padding:8px 10px;font-size:.82rem}}
 
   /* hero */
-  .hero{padding:72px 0 56px}
-  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .hero{padding:56px 0 48px}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
   .hero h1 span{color:var(--blue)}
-  .hero .lead{margin:18px 0 26px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .fine{font-size:.85rem;color:var(--muted);margin-top:14px}
-  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:0 10px 30px rgba(29,78,216,.08)}
-  .panel h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:14px}
-  .panel ul{list-style:none}
-  .panel li{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:.95rem}
-  .panel li:first-child{border-top:0}
-  .tick{flex:none;width:20px;height:20px;border-radius:50%;background:var(--blue-l);color:var(--blue);font-size:.75rem;display:grid;place-items:center;font-weight:800;margin-top:2px}
-  @media(max-width:820px){.hero-grid{grid-template-columns:1fr}}
+  .hero .lead{margin:16px 0 24px}
+  .cta{display:flex;gap:10px;flex-wrap:wrap}
+  .fine{font-size:.88rem;color:var(--muted);margin-top:14px}
+  .flow{background:#fff;border-radius:16px;box-shadow:var(--sh2);padding:22px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}
+  .flow h3{font-size:.82rem;color:var(--muted);font-weight:700;margin-bottom:10px}
+  .flow ul{list-style:none;display:grid;gap:8px}
+  .flow li{display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:10px;padding:10px 12px;font-size:.93rem;font-weight:600}
+  .ic{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+  .ic svg{width:16px;height:16px}
+  .ic.b{background:var(--blue-l);color:var(--blue)}.ic.g{background:var(--green-l);color:var(--green)}.ic.a{background:var(--amber-l);color:var(--amber)}.ic.r{background:var(--red-l);color:var(--red)}
+  .sale{display:grid;justify-items:center;gap:6px;font-size:.8rem;font-weight:700;color:var(--blue-d)}
+  .sale i{width:64px;height:64px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 8px var(--blue-l)}
+  .sale svg{width:28px;height:28px}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  @media(max-width:520px){.flow{grid-template-columns:1fr}.sale{grid-auto-flow:column;justify-content:start;align-items:center}.sale i{width:48px;height:48px;box-shadow:0 0 0 6px var(--blue-l)}}
 
-  /* stats */
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
-  .stat b{display:block;font-size:1.9rem;color:var(--blue);letter-spacing:-.02em;line-height:1.1}
-  .stat span{font-size:.9rem;color:var(--muted)}
-  .src{font-size:.8rem;color:var(--muted);margin-top:14px}
-  @media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media(max-width:520px){.stat{padding:16px}.stat b{font-size:1.4rem}}
+  /* señales */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .quote{display:flex;gap:12px;align-items:flex-start;font-size:1rem;font-weight:500}
+  .quote .ic{margin-top:1px}
+  .band{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:18px;background:var(--blue-l);border-radius:var(--r);padding:16px 20px}
+  .band p{font-weight:700;color:var(--blue-d)}
+  @media(max-width:640px){.grid2{grid-template-columns:1fr}}
 
-  /* grids / cards */
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
-  .card p{color:var(--muted);font-size:.94rem}
-  .num{width:34px;height:34px;border-radius:10px;background:var(--blue-l);color:var(--blue);font-weight:800;display:grid;place-items:center;margin-bottom:12px}
-  @media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
-  @media(max-width:600px){.grid3{grid-template-columns:1fr}}
+  /* pasos */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .step .n{width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+  .step small{display:block;color:var(--blue);font-weight:700;font-size:.82rem;margin-bottom:2px}
+  @media(max-width:760px){.steps{grid-template-columns:1fr}}
 
-  /* phases */
-  .phase{position:relative}
-  .phase .wk{font-size:.78rem;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.07em}
-  .phase ul{margin:10px 0 0 18px;color:var(--muted);font-size:.92rem}
-  .phase .out{margin-top:14px;padding-top:12px;border-top:1px dashed var(--blue-m);font-size:.88rem}
-  .phase .out b{color:var(--blue-d)}
-  .timeline{display:flex;height:10px;border-radius:99px;overflow:hidden;margin:0 0 8px;background:var(--line)}
-  .timeline i:nth-child(1){flex:3;background:var(--blue-m)}
-  .timeline i:nth-child(2){flex:5;background:var(--blue)}
-  .timeline i:nth-child(3){flex:4;background:var(--blue-d)}
-  .tl-lbl{display:flex;font-size:.78rem;color:var(--muted);margin-bottom:24px}
-  .tl-lbl span:nth-child(1){flex:3}.tl-lbl span:nth-child(2){flex:5}.tl-lbl span:nth-child(3){flex:4}
+  /* planes */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
+  .plan{display:flex;flex-direction:column;position:relative}
+  .plan.pop{box-shadow:0 0 0 2px var(--blue),var(--sh2)}
+  .tag{position:absolute;top:-11px;left:20px;background:var(--blue);color:#fff;font-size:.72rem;font-weight:700;padding:3px 10px;border-radius:99px}
+  .plan h3{font-size:1.25rem}
+  .plan .for{margin:4px 0 12px}
+  .price{font-size:1.45rem;font-weight:800;color:var(--blue-d);line-height:1.2}
+  .price small{display:block;font-size:.82rem;font-weight:500;color:var(--muted)}
+  .plan ul{list-style:none;margin:14px 0 18px;flex:1;display:grid;gap:6px;align-content:start}
+  .plan li{display:flex;gap:8px;font-size:.93rem}
+  .plan li:before{content:"✓";color:var(--green);font-weight:800}
+  .note{margin-top:14px;font-size:.88rem;color:var(--muted);text-align:center}
+  @media(max-width:860px){.plans{grid-template-columns:1fr}}
 
-  /* plans */
-  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-  .plan{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
-  .plan.pop{border:2px solid var(--blue);box-shadow:0 12px 32px rgba(29,78,216,.13);position:relative}
-  .tag{position:absolute;top:-12px;left:22px;background:var(--blue);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;padding:3px 11px;border-radius:99px}
-  .plan .kind{font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
-  .plan h3{font-size:1.35rem;margin:4px 0 8px}
-  .price{font-size:1.6rem;font-weight:800;color:var(--blue-d);letter-spacing:-.02em;line-height:1.2}
-  .price small{display:block;font-size:.82rem;font-weight:500;color:var(--muted);letter-spacing:0}
-  .plan ul{list-style:none;margin:18px 0 22px;flex:1}
-  .plan li{display:flex;gap:9px;padding:6px 0;font-size:.93rem}
-  .plan li:before{content:"✓";color:var(--blue);font-weight:800}
-  .plan .btn{text-align:center}
-  .plan-note{margin-top:18px;font-size:.9rem;color:var(--muted);text-align:center}
-  @media(max-width:900px){.plans{grid-template-columns:1fr}}
-
-  /* playbooks */
-  details.pb{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0;overflow:hidden}
-  details.pb summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;align-items:center;gap:14px}
-  details.pb summary::-webkit-details-marker{display:none}
-  details.pb summary .num{margin:0;flex:none}
-  details.pb summary strong{display:block}
-  details.pb summary em{font-style:normal;font-size:.88rem;color:var(--muted)}
-  details.pb summary:after{content:"+";margin-left:auto;font-size:1.4rem;color:var(--blue);font-weight:600}
-  details.pb[open] summary:after{content:"–"}
-  details.pb[open]{border-color:var(--blue-m)}
-  .pb-body{padding:0 22px 22px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px;font-size:.92rem}
-  .pb-body h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.07em;color:var(--blue);margin-bottom:8px}
-  .pb-body ol,.pb-body ul{margin-left:18px;color:var(--muted)}
-  .pb-body li{margin-bottom:4px}
-  .pb-body .tools{grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.86rem}
-  .pb-list{display:grid;gap:12px}
-  @media(max-width:700px){.pb-body{grid-template-columns:1fr}}
-
-  /* dashboard */
-  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:8px}
-  .kpi{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:var(--r);padding:18px}
-  .kpi h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:var(--blue)}
-  .kpi li{list-style:none;font-size:.9rem;color:var(--muted);padding:3px 0}
-  @media(max-width:900px){.kpis{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.kpis{grid-template-columns:1fr}}
-
-  /* cadence / incidents */
-  .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-  @media(max-width:820px){.two{grid-template-columns:1fr}}
-  .row{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:.92rem}
-  .row:first-of-type{border-top:0}
-  .row b{flex:none;min-width:84px;color:var(--blue-d)}
-  .row span{color:var(--muted)}
-  .lvl{flex:none;width:36px;height:36px;border-radius:10px;background:var(--blue);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.85rem}
-  .lvl.n2{background:#2F5FE0}.lvl.n3{background:var(--blue-d)}
-  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
-  .cycle div{background:var(--blue-l);border-radius:12px;padding:14px;font-size:.88rem}
-  .cycle b{display:block;color:var(--blue-d)}
-  @media(max-width:700px){.cycle{grid-template-columns:1fr 1fr}}
+  /* equipo */
+  .team{display:grid;grid-template-columns:84px 1fr;gap:18px;align-items:center}
+  .avatar{width:84px;height:84px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:1.7rem;display:grid;place-items:center;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--blue-l)}
 
   /* faq */
-  .faq{max-width:760px;margin:0 auto}
-  .faq details{border-bottom:1px solid var(--line);padding:16px 0}
+  .faq{max-width:760px;margin:0 auto;padding:6px 22px}
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq details:last-child{border-bottom:0}
   .faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
   .faq summary::-webkit-details-marker{display:none}
   .faq summary:after{content:"+";color:var(--blue);font-size:1.3rem;line-height:1}
   .faq details[open] summary:after{content:"–"}
-  .faq p{color:var(--muted);margin-top:10px;font-size:.95rem}
+  .faq p{color:var(--muted);margin-top:8px;font-size:.95rem}
 
-  /* contact */
-  .contact{background:var(--blue-d);color:#fff;border-radius:20px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
-  .contact h2{color:#fff}.contact p{color:#CFE0FF}
-  form{display:grid;gap:12px}
-  input,select,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid transparent;font:inherit;font-size:.95rem;color:var(--ink);background:#fff}
-  input:focus,select:focus,textarea:focus{outline:2px solid var(--blue-m)}
-  a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--blue-m);outline-offset:2px}
-  .msg{display:none;background:#fff;color:var(--ink);border-radius:10px;padding:12px 14px;font-size:.92rem}
+  /* contacto */
+  .contact{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:start}
+  .contact .side{display:grid;gap:14px}
+  .wa-card{background:var(--green-l);border-radius:var(--r);padding:20px}
+  .wa-card p{color:#14532D;margin:4px 0 12px;font-size:.95rem}
+  form{display:grid;gap:10px}
+  input,textarea{width:100%;padding:12px 14px;border-radius:8px;border:1px solid var(--line);font:inherit;font-size:16px;color:var(--ink);background:#F5F6F7}
+  input:focus,textarea:focus{background:#fff;border-color:var(--blue)}
+  textarea{min-height:90px;resize:vertical}
+  .msg{display:none;background:var(--green-l);color:#14532D;border-radius:8px;padding:12px 14px;font-size:.93rem}
   .msg.show{display:block}
-  textarea{min-height:84px;resize:vertical}
-  .contact .btn-p{background:#fff;color:var(--blue-d);border-color:#fff}
-  .contact .btn-p:hover{background:var(--blue-l)}
-  @media(max-width:820px){.contact{grid-template-columns:1fr;padding:28px}}
+  @media(max-width:820px){.contact{grid-template-columns:1fr}}
 
-  /* footer */
-  footer{padding:36px 0 44px;font-size:.88rem;color:var(--muted)}
-  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-  .foot p{max-width:520px}
-  .notice{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:.82rem}
-
-  /* mejoras dic 2026 */
-  .quote{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;font-size:1rem;position:relative}
-  .quote:before{content:"\201C";display:block;font-size:2.4rem;line-height:.8;color:var(--blue);font-weight:800;margin-bottom:6px}
-  .signal-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:26px;background:var(--blue-l);border-radius:var(--r);padding:18px 22px}
-  .signal-cta p{font-weight:700;color:var(--blue-d)}
-  .now{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
-  .vp{background:var(--blue-d);color:#fff;border-radius:20px;padding:36px;margin-bottom:28px}
-  .vp h2{color:#fff}.vp p{color:#CFE0FF;max-width:820px}
-  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-  @media(max-width:900px){.grid4{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.grid4,.now{grid-template-columns:1fr}}
-  .for{font-size:.92rem;color:var(--muted);margin-bottom:6px}
-  .result{margin-top:12px;font-size:.88rem;color:var(--blue-d);font-weight:600}
-  .team{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center}
-  .avatar{width:120px;height:120px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:2.4rem;display:grid;place-items:center}
-  @media(max-width:560px){.team{grid-template-columns:1fr}}
-  .foot nav a{color:var(--blue);text-decoration:underline}
+  footer{padding:32px 0 96px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);background:#fff}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  .foot a.u{color:var(--blue)}
   .slogan{font-weight:700;color:var(--ink);margin-top:6px}
+
+  /* botones flotantes y chat */
+  .fab{position:fixed;right:18px;z-index:40;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+  .fab svg{width:28px;height:28px}
+  .fab.wa{bottom:18px;background:var(--wa);color:#fff}
+  .fab.chat{bottom:84px;background:var(--blue);color:#fff}
+  .chat-box{position:fixed;right:18px;bottom:150px;z-index:41;width:min(360px,calc(100vw - 36px));max-height:min(560px,calc(100vh - 180px));background:#fff;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.22);display:none;flex-direction:column;overflow:hidden}
+  .chat-box.open{display:flex}
+  .chat-top{background:var(--blue);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
+  .chat-top img{width:32px;height:32px;border-radius:8px;background:#fff}
+  .chat-top b{display:block;font-size:.98rem}.chat-top span{font-size:.8rem;opacity:.85}
+  .chat-top button{margin-left:auto;background:none;border:0;color:#fff;font-size:1.4rem;cursor:pointer;width:36px;height:36px;border-radius:8px}
+  .chat-log{padding:14px;overflow-y:auto;display:grid;gap:8px;align-content:start;flex:1;background:var(--bg)}
+  .bub{max-width:88%;padding:9px 12px;border-radius:14px;font-size:.92rem;line-height:1.45}
+  .bub.bot{background:#fff;box-shadow:var(--sh);border-bottom-left-radius:4px}
+  .bub.me{background:var(--blue);color:#fff;justify-self:end;border-bottom-right-radius:4px}
+  .chips{padding:10px 12px;display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--line);max-height:170px;overflow-y:auto}
+  .chips button{background:var(--blue-l);color:var(--blue-d);border:0;border-radius:99px;padding:8px 12px;font:inherit;font-size:.84rem;font-weight:600;cursor:pointer;text-align:left}
+  .chips button:hover{background:#D6E3FF}
+  .chips a{background:var(--wa);color:#073B1C;border-radius:99px;padding:8px 12px;font-size:.84rem;font-weight:700}
+  @media(max-width:520px){.fab{right:14px;width:52px;height:52px}.fab.chat{bottom:78px}.chat-box{right:14px;bottom:140px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 6.5a1.5 1.5 0 1 0 0 .01zm5 0a1.5 1.5 0 1 0 0 .01zm5 0a1.5 1.5 0 1 0 0 .01z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7l9-4 9 4-9 4-9-4zm0 0v10l9 4 9-4V7M12 11v10"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 8H6.2M9 20h.01M17 20h.01"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 7h18v10H3zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6 10v.01M18 14v.01"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 6h12v10H2zM14 10h4l3 3v3h-7M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l10 18H2L12 3zM12 10v4M12 17.5v.01"/></symbol>
+</svg>
 
 <header>
   <div class="wrap nav">
     <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce</a>
     <nav class="links">
-      <a href="#senales">Señales</a>
-      <a href="#por-que-ahora">Por qué ahora</a>
-      <a href="#planes">Planes</a>
       <a href="#como-funciona">Cómo funciona</a>
-      <a href="#equipo">Equipo</a>
+      <a href="#planes">Planes</a>
       <a href="#faq">Preguntas</a>
+      <a href="#contacto">Contacto</a>
     </nav>
     <a class="btn btn-p" href="#contacto">Agenda 30 minutos</a>
   </div>
 </header>
 
-<!-- HERO -->
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Gerente de Operaciones como servicio</span>
-      <h1>Tu ecommerce vende. <span>Nosotros ordenamos todo lo que pasa después.</span></h1>
-      <p class="lead">Un COO senior y un analista se suman a tu equipo para controlar inventario, caja, despacho y atención. Tú vuelves a pensar en crecer; nosotros llevamos el día a día con un tablero de 16 KPIs.</p>
+      <h1>Tu ecommerce vende. <span>Nosotros ordenamos lo que pasa antes y después de cada venta.</span></h1>
+      <p class="lead">Antes: stock, compras y caja. Después: despacho, cobranza y atención. Un gerente de operaciones con experiencia se suma a tu equipo, por una mensualidad.</p>
       <div class="cta">
         <a class="btn btn-p" href="#contacto">Agenda una conversación de 30 minutos</a>
-        <a class="btn btn-s" href="#planes">Ver planes y precios</a>
+        <a class="btn btn-wa js-wa" href="https://wa.me/56947314722" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Escríbenos por WhatsApp</a>
       </div>
-      <p class="fine">Respuesta en 24 horas hábiles · Sin cambiar tus sistemas · Para ecommerce y pymes en Chile</p>
+      <p class="fine">Respondemos en menos de 24 horas hábiles · Trabajamos con tus sistemas actuales</p>
     </div>
-    <aside class="panel">
-      <h3>Lo que cambia en tu operación</h3>
-      <ul>
-        <li><span class="tick">✓</span><span><b>Menos quiebres de stock.</b> Punto de reorden por producto y alertas antes de quedarte sin lo que más se vende.</span></li>
-        <li><span class="tick">✓</span><span><b>Caja que ves venir.</b> Proyección semanal de flujo y cobranza con seguimiento.</span></li>
-        <li><span class="tick">✓</span><span><b>Un tablero que miras cada mañana.</b> 16 KPIs de ventas, inventario, logística y finanzas.</span></li>
-        <li><span class="tick">✓</span><span><b>Incidentes con protocolo.</b> Niveles N1 a N3, con responsable y tiempo de respuesta.</span></li>
-      </ul>
-    </aside>
+    <div class="flow" aria-label="Lo que ordenamos antes y después de cada venta">
+      <div>
+        <h3>Antes de la venta</h3>
+        <ul>
+          <li><span class="ic b"><svg><use href="#i-box"/></svg></span>Stock disponible</li>
+          <li><span class="ic a"><svg><use href="#i-cart"/></svg></span>Compras a tiempo</li>
+          <li><span class="ic g"><svg><use href="#i-cash"/></svg></span>Caja para reponer</li>
+        </ul>
+      </div>
+      <div class="sale"><i><svg><use href="#i-cart"/></svg></i>Venta</div>
+      <div>
+        <h3>Después de la venta</h3>
+        <ul>
+          <li><span class="ic b"><svg><use href="#i-truck"/></svg></span>Despacho a tiempo</li>
+          <li><span class="ic g"><svg><use href="#i-cash"/></svg></span>Cobranza al día</li>
+          <li><span class="ic a"><svg><use href="#i-user"/></svg></span>Cliente atendido</li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- SEÑALES -->
-<section id="senales" class="white">
+<section id="senales" style="padding-top:24px">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Señales</span>
-      <h2>Señales de que tu operación tocó techo</h2>
-      <p class="lead">Frases que reconocen muchos dueños de tiendas online en Chile.</p>
+      <h2>¿Te suena alguna?</h2>
     </div>
-    <div class="grid3">
-      <div class="quote">Vendo, pero se me acaba el stock de lo que más sale.</div>
-      <div class="quote">Facturo bien y aun así me falta caja a fin de mes.</div>
-      <div class="quote">Cada despacho es una sorpresa: atrasos, devoluciones, costos que suben.</div>
-      <div class="quote">Todo pasa por mí y no tengo tiempo para pensar en crecer.</div>
-      <div class="quote">Decido por intuición porque no tengo los números a mano.</div>
-      <div class="quote">Me entero del problema cuando el cliente ya reclamó.</div>
+    <div class="grid2">
+      <div class="card quote"><span class="ic r"><svg><use href="#i-alert"/></svg></span>“Se me acaba el stock justo de lo que más se vende.”</div>
+      <div class="card quote"><span class="ic r"><svg><use href="#i-alert"/></svg></span>“Facturo bien, pero a fin de mes me falta caja.”</div>
+      <div class="card quote"><span class="ic r"><svg><use href="#i-alert"/></svg></span>“Cada despacho es una sorpresa.”</div>
+      <div class="card quote"><span class="ic r"><svg><use href="#i-alert"/></svg></span>“Todo pasa por mí y no me queda tiempo para crecer.”</div>
     </div>
-    <div class="signal-cta"><p>Si te viste en dos o más, conversemos.</p><a class="btn btn-p" href="#contacto">Agenda 30 minutos</a></div>
+    <div class="band"><p>Si te reconoces en dos o más, conversemos.</p><a class="btn btn-p" href="#contacto">Agenda 30 minutos</a></div>
   </div>
 </section>
 
-<!-- POR QUÉ AHORA -->
-<section id="por-que-ahora">
+<section id="como-funciona" style="background:#fff">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Por qué ahora</span>
-      <h2>Vender ya no es el problema. Sostener la operación sí.</h2>
-      <p class="lead">El ecommerce en Chile crece 12,2% real en 2026, pero el 84,1% de las liquidaciones de empresas entre enero y agosto fueron micro y pequeñas.</p>
+      <h2>Cómo funciona</h2>
+      <p class="lead">Tres pasos. El detalle lo vemos juntos en la reunión.</p>
     </div>
-    <div class="now">
-      <div class="stat"><b>+12,2%</b><span>crecimiento real del comercio electrónico en Chile en 2026 · Fuente: Cámara de Comercio de Santiago (oct. 2026)</span></div>
-      <div class="stat"><b>84,1%</b><span>de las liquidaciones de empresas entre enero y agosto de 2026 fueron micro y pequeñas · Fuente: Superir</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- PROPUESTA Y DIFERENCIADORES -->
-<section id="propuesta" class="white">
-  <div class="wrap">
-    <div class="vp">
-      <h2>La operación de tu ecommerce en orden en 12 semanas, sin contratar un gerente de planta</h2>
-      <p>Para dueños de ecommerce y pymes en Chile que venden más de lo que su operación aguanta. Un COO senior y un analista ordenan inventario, caja, despacho y atención en 12 semanas, con playbooks probados y un tablero de 16 KPIs. A diferencia de una consultoría, no entregamos un informe y nos vamos: operamos contigo semana a semana. A diferencia de contratar un gerente, pagas solo lo que tu etapa necesita.</p>
-    </div>
-    <div class="grid4">
-      <div class="card"><div class="num">1</div><h3>Seniority a fracción del costo</h3><p>Un gerente con experiencia, sin sueldo fijo, finiquito ni meses de búsqueda.</p></div>
-      <div class="card"><div class="num">2</div><h3>Método, no horas</h3><p>Seis playbooks con pasos y KPIs, más un plan de 12 semanas con fases claras.</p></div>
-      <div class="card"><div class="num">3</div><h3>Se queda en tu empresa</h3><p>Playbooks y tablero quedan instalados; la fase “Ritmo propio” deja a tu equipo operando.</p></div>
-      <div class="card"><div class="num">4</div><h3>Sin cambiar tus sistemas</h3><p>Trabajamos sobre tu Shopify, ERP o planillas actuales.</p></div>
+    <div class="steps">
+      <div class="card step" style="box-shadow:var(--sh2)"><div class="n">1</div><small>30 minutos, sin costo</small><h3>Conversamos</h3><p>Nos cuentas cómo opera tu negocio y vemos si te podemos ayudar.</p></div>
+      <div class="card step" style="box-shadow:var(--sh2)"><div class="n">2</div><small>2 semanas</small><h3>Diagnóstico</h3><p>Revisamos tu operación y te mostramos dónde se pierde plata y tiempo, con un plan para los próximos 90 días.</p></div>
+      <div class="card step" style="box-shadow:var(--sh2)"><div class="n">3</div><small>12 semanas</small><h3>Ordenamos contigo</h3><p>Trabajamos semana a semana con tu equipo hasta que la operación funcione sin depender de ti.</p></div>
     </div>
   </div>
 </section>
 
-<!-- PLANES -->
 <section id="planes">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="eyebrow">Planes</span>
-      <h2>Para quién es cada plan y desde cuánto</h2>
-      <p class="lead">Un gerente de operaciones por suscripción. Empieza con un diagnóstico y escala a tu ritmo.</p>
+      <h2>Planes</h2>
+      <p class="lead">Empiezas con el diagnóstico y sigues con el plan que calce con tu etapa.</p>
     </div>
     <div class="plans">
-      <div class="plan">
-        <span class="kind">Entrada</span>
+      <div class="card plan">
         <h3>Diagnóstico</h3>
-        <p class="for">Para saber exactamente dónde se te escapa la plata y el tiempo.</p>
-        <div class="price">Pago único<small>Valor según el tamaño de tu operación</small></div>
-        <ul>
-          <li>Auditoría en 2 semanas</li>
-          <li>Tablero de KPIs inicial</li>
-          <li>Plan de 90 días</li>
-          <li>Brecha operacional documentada</li>
-        </ul>
+        <p class="for">Para saber dónde se te escapa la plata y el tiempo.</p>
+        <div class="price">Pago único<small>Según el tamaño de tu operación</small></div>
+        <ul><li>Revisión completa en 2 semanas</li><li>Tus números clave en un tablero</li><li>Plan de 90 días</li></ul>
         <a class="btn btn-s" href="#contacto">Quiero un diagnóstico</a>
       </div>
-      <div class="plan pop">
-        <span class="tag">MÁS POPULAR</span>
-        <span class="kind">Recurrente</span>
+      <div class="card plan pop">
+        <span class="tag">Más elegido</span>
         <h3>COO Growth</h3>
-        <p class="for">Para pymes que ya venden de forma constante y donde el dueño opera todo.</p>
+        <p class="for">Para pymes que ya venden y donde el dueño hace de todo.</p>
         <div class="price">Desde $1.200.000<small>+ IVA al mes</small></div>
-        <ul>
-          <li>Reunión semanal de operaciones</li>
-          <li>Gestión de proveedores y 3PL</li>
-          <li>Planificación simple de demanda</li>
-          <li>Control de costos mensual</li>
-          <li>Tablero diario y revisión mensual</li>
-        </ul>
+        <ul><li>Reunión semanal con tu gerente</li><li>Proveedores y despacho bajo control</li><li>Tablero diario y revisión mensual</li></ul>
         <a class="btn btn-p" href="#contacto">Quiero COO Growth</a>
       </div>
-      <div class="plan">
-        <span class="kind">Full service</span>
+      <div class="card plan">
         <h3>COO Scale</h3>
         <p class="for">Para operaciones con bodega, equipo propio y temporadas altas.</p>
         <div class="price">Desde $3.000.000<small>+ IVA al mes</small></div>
-        <ul>
-          <li>Todo lo de Growth, más:</li>
-          <li>Logística y fulfillment</li>
-          <li>Gestión de temporada alta</li>
-          <li>Supervisión del equipo operativo</li>
-          <li>Revisión semanal de P&amp;L</li>
-        </ul>
+        <ul><li>Todo lo de Growth</li><li>Bodega, despacho y temporada alta</li><li>Supervisión de tu equipo</li></ul>
         <a class="btn btn-s" href="#contacto">Quiero COO Scale</a>
       </div>
     </div>
-    <p class="plan-note">El valor final se confirma tras la conversación inicial · Un COO senior con un analista · Contratos de 6 a 12 meses</p>
+    <p class="note">Contratos de 6 a 12 meses. El valor final se confirma después de la primera conversación.</p>
   </div>
 </section>
 
-<!-- COMO FUNCIONA -->
-<section id="como-funciona" class="white">
+<section id="equipo" style="padding-top:8px">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Cómo funciona</span>
-      <h2>Qué tienes al final de cada fase</h2>
-      <p class="lead">Un plan de 12 semanas para que tu operación quede ordenada, predecible y en manos de tu equipo.</p>
-    </div>
-    <div class="timeline"><i></i><i></i><i></i></div>
-    <div class="tl-lbl"><span>Semanas 1–3</span><span>Semanas 4–8</span><span>Semanas 9–12</span></div>
-    <div class="grid3">
-      <div class="card phase">
-        <div class="wk">Fase 1 · Semanas 1–3</div>
-        <h3>Encendido</h3>
-        <p>Medimos todo y apagamos los incendios urgentes.</p>
-        <ul>
-          <li>Diagnóstico y accesos a tus plataformas</li>
-          <li>Auditoría de inventario, cartera y órdenes</li>
-          <li>Plan de 90 días y kick-off</li>
-        </ul>
-        <div class="out"><b>Terminas con:</b> tu tablero funcionando.</div>
-      </div>
-      <div class="card phase">
-        <div class="wk">Fase 2 · Semanas 4–8</div>
-        <h3>Operación asistida</h3>
-        <p>Implementamos los playbooks junto a tu equipo.</p>
-        <ul>
-          <li>Inventario y producción</li>
-          <li>Cobranza y finanzas</li>
-          <li>Logística y 3PL</li>
-          <li>Atención al cliente</li>
-          <li>Tablero diario con los 16 KPIs</li>
-        </ul>
-        <div class="out"><b>Terminas con:</b> inventario y cobranza corriendo con proceso.</div>
-      </div>
-      <div class="card phase">
-        <div class="wk">Fase 3 · Semanas 9–12</div>
-        <h3>Ritmo propio</h3>
-        <p>Tu equipo opera con los playbooks y nosotros supervisamos.</p>
-        <ul>
-          <li>Conteos, cobranza y despacho en manos de tu equipo</li>
-          <li>Reunión semanal de 60 min con el COO</li>
-          <li>Sesión de renovación en la semana 12</li>
-        </ul>
-        <div class="out"><b>Terminas con:</b> una operación que no depende de ti para todo.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PLAYBOOKS -->
-<section id="playbooks">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Playbooks</span>
-      <h2>Seis manuales que se quedan en tu empresa</h2>
-      <p class="lead">Cada playbook es un manual con pasos, responsables, KPIs y herramientas. Queda en tu empresa, incluso si después dejas el servicio.</p>
-    </div>
-    <div class="pb-list">
-      <details class="pb">
-        <summary><div class="num">1</div><div><strong>Control de inventario</strong><em>Vender sin quiebres y sin capital inmovilizado.</em></div></summary>
-        <div class="pb-body">
-          <div><h4>Pasos</h4><ol>
-            <li>Clasificar los SKU en A, B y C según margen y rotación</li>
-            <li>Contar en ciclos: A cada semana, B cada mes y C cada trimestre</li>
-            <li>Fijar stock de seguridad y punto de reorden por SKU</li>
-            <li>Conciliar cada semana el stock físico, el ERP y la plataforma de venta</li>
-            <li>Liquidar el stock sin movimiento después de 90 días</li></ol></div>
-          <div><h4>KPIs</h4><ul><li>Rotación de inventario</li><li>Cobertura en días</li><li>Quiebres de stock (%)</li><li>Exactitud de inventario</li><li>Capital inmovilizado</li></ul></div>
-          <div class="tools"><b>Herramientas:</b> ERP/Shopify → Google Sheets · Novastock · Inventario físico cíclico</div>
-          <div class="result" style="grid-column:1/-1">Resultado: Menos quiebres y menos capital parado en bodega.</div>
-        </div>
-      </details>
-
-      <details class="pb">
-        <summary><div class="num">2</div><div><strong>Cuentas por cobrar</strong><em>Cobrar a tiempo sin dañar la relación con el cliente.</em></div></summary>
-        <div class="pb-body">
-          <div><h4>Pasos</h4><ol>
-            <li>Definir la política de crédito y el límite por cliente</li>
-            <li>Facturar dentro de 24 horas desde la entrega</li>
-            <li>Enviar recordatorios los días −3, 0, +7, +15 y +30</li>
-            <li>Revisar cada semana la antigüedad de la cartera</li>
-            <li>Escalar en orden: llamada → carta formal → cobranza o factoring</li></ol></div>
-          <div><h4>KPIs</h4><ul><li>Días de cobro (DSO)</li><li>Cartera vencida (%)</li><li>Tasa de recuperación</li><li>Concentración por cliente</li><li>Caja proyectada a 13 semanas</li></ul></div>
-          <div class="tools"><b>Herramientas:</b> Buk/Nubox · Facturación electrónica SII · Fintoc · Factoring.cl</div>
-          <div class="result" style="grid-column:1/-1">Resultado: Cobras a tiempo y ves la caja de las próximas 13 semanas.</div>
-        </div>
-      </details>
-
-      <details class="pb">
-        <summary><div class="num">3</div><div><strong>Planificación y abastecimiento</strong><em>Producir y comprar lo que se vende, cuando se vende.</em></div></summary>
-        <div class="pb-body">
-          <div><h4>Pasos</h4><ol>
-            <li>Proyectar la demanda mensual por familia, con CyberDay y Black Friday</li>
-            <li>Acordar el plan maestro en una reunión mensual de ventas y operaciones</li>
-            <li>Armar la lista de materiales y el costo por unidad</li>
-            <li>Planificar compras según plazo de entrega y proveedor alternativo</li>
-            <li>Programar la semana y controlar la calidad de cada lote</li>
-            <li>Comparar plan y real, y ajustar el ciclo siguiente</li></ol></div>
-          <div><h4>KPIs</h4><ul><li>Precisión del pronóstico</li><li>Cumplimiento del plan</li><li>Plazo de entrega de proveedores</li><li>Costo por unidad</li><li>Merma (%)</li></ul></div>
-          <div class="tools"><b>Herramientas:</b> Google Sheets MPS · Trello por lote · Meet mensual S&amp;OP · Proveedor alterno documentado</div>
-          <div class="result" style="grid-column:1/-1">Resultado: Compras y produces lo que se vende, también en CyberDay y Black Friday.</div>
-        </div>
-      </details>
-
-      <details class="pb">
-        <summary><div class="num">4</div><div><strong>Despacho y última milla</strong><em>Entregar a tiempo, al menor costo, con cero quejas de envío.</em></div></summary>
-        <div class="pb-body">
-          <div><h4>Pasos</h4><ol>
-            <li>Negociar tarifas y SLA con al menos 2 transportistas (principal + alternativo)</li>
-            <li>Definir corte de pedidos diario y reglas de empaque por tipo de producto</li>
-            <li>Generar guía de despacho automática y enviar tracking al cliente</li>
-            <li>Monitorear a diario los pedidos en tránsito y los vencidos de SLA</li>
-            <li>Gestionar devoluciones con formulario único</li>
-            <li>Revisar cada mes el costo por kg y los incidentes por transportista</li></ol></div>
-          <div><h4>KPIs</h4><ul><li>% entregas a tiempo (OTD)</li><li>Costo por envío (CLP/kg)</li><li>Tasa de devolución (%)</li><li>Incidentes por transportista</li><li>NPS de entrega</li></ul></div>
-          <div class="tools"><b>Herramientas:</b> Shipit · Beetrack · Starken / Chilexpress / 3PL · Shopify Fulfillment</div>
-          <div class="result" style="grid-column:1/-1">Resultado: Despachos a tiempo, a menor costo y con menos reclamos.</div>
-        </div>
-      </details>
-
-      <details class="pb">
-        <summary><div class="num">5</div><div><strong>Soporte y posventa</strong><em>Resolver rápido, retener al cliente y convertir problemas en datos.</em></div></summary>
-        <div class="pb-body">
-          <div><h4>Pasos</h4><ol>
-            <li>Centralizar todos los canales en un inbox único (chat, mail, redes)</li>
-            <li>Definir SLA: primera respuesta en menos de 4 h hábiles, resolución en menos de 24 h</li>
-            <li>Crear un árbol de categorías de reclamo: envío, producto, facturación, garantía</li>
-            <li>Autorizar al agente a ofrecer descuento o reenvío hasta $20.000 sin escalar</li>
-            <li>Escalar al COO si el reclamo supera el límite o implica reputación pública</li>
-            <li>Registrar cada caso y analizar el top-5 mensual para eliminar la causa raíz</li></ol></div>
-          <div><h4>KPIs</h4><ul><li>Tiempo de primera respuesta</li><li>Tiempo de resolución</li><li>CSAT</li><li>Tasa de reclamos (%)</li><li>Recompra post-reclamo</li></ul></div>
-          <div class="tools"><b>Herramientas:</b> Zendesk / Freshdesk · Tidio (chat) · Redes sociales unificadas · Google Forms para registro</div>
-          <div class="result" style="grid-column:1/-1">Resultado: Reclamos resueltos en menos de 24 horas y clientes que vuelven a comprar.</div>
-        </div>
-      </details>
-
-      <details class="pb">
-        <summary><div class="num">6</div><div><strong>Tablero de control operacional</strong><em>Tomar decisiones con datos, no con intuición.</em></div></summary>
-        <div class="pb-body" style="grid-template-columns:1fr">
-          <div>Tablero diario automático, revisión semanal contigo e informe mensual con tendencias. Son 16 indicadores clave en 4 áreas (ver más abajo).</div>
-          <div class="result" style="grid-column:1/-1">Resultado: Decisiones con datos, no con intuición.</div>
-        </div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- TABLERO -->
-<section class="white">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Tablero</span>
-      <h2>16 indicadores para decidir con datos</h2>
-      <p class="lead">Tablero diario automático, revisión semanal contigo e informe mensual con tendencias.</p>
-    </div>
-    <div class="kpis">
-      <div class="kpi"><h3>Ventas</h3><ul><li>GMV semanal</li><li>Ticket promedio</li><li>Tasa de conversión</li><li>Nuevos vs. recurrentes</li></ul></div>
-      <div class="kpi"><h3>Inventario</h3><ul><li>Rotación</li><li>Cobertura en días</li><li>Quiebres de stock</li><li>Capital inmovilizado</li></ul></div>
-      <div class="kpi"><h3>Logística</h3><ul><li>OTD (%)</li><li>Costo por envío</li><li>Tasa de devolución</li><li>NPS de entrega</li></ul></div>
-      <div class="kpi"><h3>Finanzas</h3><ul><li>Margen bruto</li><li>Caja proyectada</li><li>DSO</li><li>Cartera vencida (%)</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<!-- ACOMPAÑAMIENTO -->
-<section class="white">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Acompañamiento continuo</span>
-      <h2>Un servicio que mejora mes a mes</h2>
-      <p class="lead">Revisiones periódicas, escalamiento de incidentes y un ciclo de mejora continua.</p>
-    </div>
-    <div class="two">
-      <div class="card">
-        <h3>Cadencia de revisiones</h3>
-        <div class="row"><b>Semanal</b><span>COO + cliente (60 min). Dashboard de los últimos 7 días, top 3 problemas con responsable y fecha, alertas de inventario o caja. Resumen en 24 h.</span></div>
-        <div class="row"><b>Mensual</b><span>COO + dueño (90 min). P&amp;L operacional, KPIs vs. meta, estado del plan de 90 días y 1–3 mejoras. Informe PDF con tendencias.</span></div>
-        <div class="row"><b>Trimestral</b><span>COO senior + dueño (2 h). Revisión estratégica, benchmarking vs. industria y decisiones de inversión o ahorro.</span></div>
-      </div>
-      <div class="card">
-        <h3>Protocolo de incidentes</h3>
-        <div class="row"><div class="lvl">N1</div><span><b style="min-width:0">Menor · &lt; 24 h.</b> Retraso de un envío, error en factura, ajuste de stock. Responde el analista.</span></div>
-        <div class="row"><div class="lvl n2">N2</div><span><b style="min-width:0">Moderado · &lt; 48 h.</b> Quiebre de stock crítico, DSO &gt; 60 días, reclamo público. COO + cliente.</span></div>
-        <div class="row"><div class="lvl n3">N3</div><span><b style="min-width:0">Grave · &lt; 72 h.</b> Pérdida de proveedor clave, fraude, tienda caída más de 12 h. COO senior + dueño, con postmortem escrito.</span></div>
-      </div>
-    </div>
-    <div class="cycle">
-      <div><b>1 · Medir</b>Dashboard semanal y KPIs fuera de meta.</div>
-      <div><b>2 · Analizar</b>Top-5 mensual y causa raíz.</div>
-      <div><b>3 · Mejorar</b>Un quick win ejecutado en el mes.</div>
-      <div><b>4 · Estandarizar</b>Playbook actualizado y documentado.</div>
-    </div>
-  </div>
-</section>
-
-<!-- EQUIPO -->
-<section id="equipo" class="white">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Equipo</span>
-      <h2>Quién será tu gerente</h2>
-    </div>
-    <div class="card team">
+    <div class="card team" style="box-shadow:var(--sh2)">
       <div class="avatar" aria-hidden="true">JP</div>
       <div>
-        <h3>José Luis Pineda · COO senior</h3>
-        <p>Ingeniero civil industrial con más de 25 años en tecnología y operaciones en Chile y Latinoamérica, con paso por IBM, Oracle, TCS y HP. Lidera cada cuenta junto a un analista de operaciones dedicado.</p>
+        <h3>Tu gerente: José Luis Pineda</h3>
+        <p>Ingeniero civil industrial, más de 25 años en operaciones y tecnología en Chile y Latinoamérica (IBM, Oracle, TCS, HP). Trabaja cada cuenta junto a un analista.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section id="faq">
+<section id="faq" style="background:#fff">
   <div class="wrap">
     <div class="sec-head center">
-      <span class="eyebrow">Preguntas frecuentes</span>
-      <h2>Lo que suelen preguntarnos</h2>
+      <h2>Preguntas frecuentes</h2>
+      <p class="lead">¿Otra duda? Abre el chat de preguntas rápidas o escríbenos por WhatsApp.</p>
     </div>
-    <div class="faq">
-      <details><summary>¿Cómo empiezo?</summary><p>Con una conversación de 30 minutos, sin costo. Si hace sentido, partimos con un diagnóstico de 2 semanas: auditamos tu operación, armamos un tablero inicial de KPIs y te entregamos un plan de 90 días con las brechas documentadas.</p></details>
-      <details><summary>¿Quiénes trabajan con mi empresa?</summary><p>José Luis Pineda, COO senior con más de 25 años en operaciones, junto a un analista de operaciones. Tienes un gerente con experiencia sin pagar uno a tiempo completo.</p></details>
-      <details><summary>¿Hay permanencia mínima?</summary><p>Los contratos de COO Growth y COO Scale son de 6 a 12 meses. En el mes 3 revisamos la madurez, en el mes 6 evaluamos el contrato y en el mes 12 renovamos con metas actualizadas.</p></details>
-      <details><summary>¿Cuánto cuesta y qué incluye el precio?</summary><p>COO Growth parte desde $1.200.000 + IVA al mes y COO Scale desde $3.000.000 + IVA al mes. Incluye al COO senior y al analista, los playbooks, el tablero de 16 KPIs y las revisiones semanales, mensuales y trimestrales. El diagnóstico es un pago único según el tamaño de tu operación. El valor final se confirma tras la conversación inicial.</p></details>
-      <details><summary>¿En qué se diferencia de contratar un gerente o una consultora?</summary><p>A diferencia de una consultoría, no entregamos un informe y nos vamos: operamos contigo semana a semana. A diferencia de contratar un gerente, no pagas sueldo fijo ni finiquito, no pierdes meses buscando y pagas solo lo que tu etapa necesita.</p></details>
-      <details><summary>¿Con qué tipo de empresas trabajan?</summary><p>Con ecommerce y pymes en Chile que venden más de lo que su operación aguanta: el dueño opera todo, hay quiebres de stock, la caja aprieta o los despachos se complican.</p></details>
-      <details><summary>¿Tengo que cambiar mis sistemas?</summary><p>No necesariamente. Trabajamos con lo que ya usas (ERP, Shopify, planillas) y recomendamos herramientas solo donde hay una brecha concreta.</p></details>
-      <details><summary>¿Qué pasa si hay un incidente grave?</summary><p>Tiene un protocolo propio: los incidentes graves (N3) se resuelven en menos de 72 horas con el COO senior y el dueño, y se documentan con un postmortem escrito.</p></details>
-      <details><summary>¿En cuánto tiempo mi equipo puede operar sin ustedes?</summary><p>El plan dura 12 semanas. Al final de la fase 3, “Ritmo propio”, tu equipo ejecuta los rituales diarios con los playbooks y el COO se enfoca en supervisar y detectar oportunidades de escala.</p></details>
+    <div class="card faq">
+      <details><summary>¿Qué es un gerente de operaciones por suscripción?</summary><p>Un gerente con experiencia que trabaja con tu empresa todas las semanas, sin que tengas que contratarlo a tiempo completo. Pagas una mensualidad según lo que necesitas.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>COO Growth desde $1.200.000 + IVA al mes y COO Scale desde $3.000.000 + IVA al mes. El diagnóstico es un pago único que depende del tamaño de tu operación.</p></details>
+      <details><summary>¿Tengo que cambiar mis sistemas?</summary><p>No. Partimos con lo que ya usas: tu tienda online, tu ERP o tus planillas.</p></details>
+      <details><summary>¿Cuánto tiempo me tienen que acompañar?</summary><p>Los contratos son de 6 a 12 meses. En 12 semanas tu equipo ya opera con las rutinas instaladas.</p></details>
+      <details><summary>¿En qué se diferencia de una consultora?</summary><p>Una consultora entrega un informe. Nosotros nos quedamos y lo hacemos contigo, semana a semana.</p></details>
     </div>
   </div>
 </section>
 
-<!-- CONTACTO -->
-<section id="contacto" style="padding-top:0">
-  <div class="wrap">
-    <div class="contact">
+<section id="contacto">
+  <div class="wrap contact">
+    <div class="side">
       <div>
-        <h2>Cuéntanos de tu operación y te respondemos en 24 horas hábiles</h2>
-        <p>Una conversación de 30 minutos, sin costo, para ver si podemos ayudarte.</p>
+        <h2>Conversemos 30 minutos</h2>
+        <p class="lead">Déjanos tus datos y te respondemos en menos de 24 horas hábiles.</p>
       </div>
-      <form id="f" name="contacto" method="POST" data-netlify="true" netlify-honeypot="_gotcha">
-        <input type="hidden" name="form-name" value="contacto">
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-        <input name="nombre" placeholder="Tu nombre" autocomplete="name" required>
-        <input name="email" type="email" placeholder="Correo" autocomplete="email" required>
-        <input name="whatsapp" type="tel" placeholder="WhatsApp (ej. +56 9 1234 5678)" autocomplete="tel">
-        <input name="empresa" placeholder="Empresa" autocomplete="organization">
-        <input name="sitio_web" placeholder="Sitio web de tu tienda" autocomplete="url">
-        <select name="ventas_mes" aria-label="Pedidos o ventas al mes">
-          <option value="">Pedidos o ventas al mes</option>
-          <option>Menos de 300 pedidos al mes</option>
-          <option>300 a 1.000 pedidos al mes</option>
-          <option>1.000 a 5.000 pedidos al mes</option>
-          <option>Más de 5.000 pedidos al mes</option>
-        </select>
-        <textarea name="dolor" placeholder="¿Cuál es tu principal dolor operacional hoy?"></textarea>
-        <button class="btn btn-p" type="submit">Quiero conversar</button>
-        <div class="msg" id="msg" role="status"></div>
-      </form>
+      <div class="wa-card">
+        <h3>¿Prefieres WhatsApp?</h3>
+        <p>Escríbenos directo al +56 9 4731 4722.</p>
+        <a class="btn btn-wa js-wa" href="https://wa.me/56947314722" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Abrir WhatsApp</a>
+      </div>
     </div>
+    <form id="f" class="card" name="contacto" method="POST" data-netlify="true" netlify-honeypot="_gotcha" style="box-shadow:var(--sh2)">
+      <input type="hidden" name="form-name" value="contacto">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <input name="nombre" placeholder="Nombre" autocomplete="name" required aria-label="Nombre">
+      <input name="email" type="email" placeholder="Correo" autocomplete="email" required aria-label="Correo">
+      <input name="whatsapp" type="tel" placeholder="WhatsApp (opcional)" autocomplete="tel" aria-label="WhatsApp">
+      <input name="empresa" placeholder="Empresa o sitio web" autocomplete="organization" aria-label="Empresa o sitio web">
+      <textarea name="dolor" placeholder="¿Qué es lo que más te complica hoy en la operación?" aria-label="Mensaje"></textarea>
+      <button class="btn btn-p" type="submit">Quiero conversar</button>
+      <div class="msg" id="msg" role="status"></div>
+    </form>
   </div>
 </section>
 
@@ -622,22 +344,68 @@
       <div>
         <a class="logo" href="#"><img src="img/isotipo.svg" alt="" width="30" height="30">Skycommerce</a>
         <p class="slogan">Operación en orden. Tú, a crecer.</p>
-        <p>Gerente de Operaciones como servicio para ecommerce y pymes en Chile.</p>
       </div>
       <div>
-        <p>Escríbenos: <a href="mailto:skycommercechile@gmail.com" style="color:var(--blue)">skycommercechile@gmail.com</a></p>
-        <nav style="margin-top:6px"><a href="privacidad.html">Política de privacidad</a></nav>
-        <p style="margin-top:8px">© 2026 Skycommerce</p>
+        <p><a class="u" href="mailto:skycommercechile@gmail.com">skycommercechile@gmail.com</a> · <a class="u js-wa" href="https://wa.me/56947314722" target="_blank" rel="noopener">+56 9 4731 4722</a></p>
+        <p style="margin-top:6px"><a class="u" href="privacidad.html">Política de privacidad</a> · © 2026 Skycommerce</p>
+        <p style="margin-top:6px">Precios en pesos chilenos (CLP) + IVA.</p>
       </div>
     </div>
-    <p class="notice">Precios referenciales en pesos chilenos (CLP) + IVA. El valor final se confirma en la cotización.</p>
   </div>
 </footer>
 
+<button class="fab chat" id="chatBtn" aria-label="Abrir preguntas rápidas" aria-expanded="false" aria-controls="chatBox"><svg><use href="#i-chat"/></svg></button>
+<a class="fab wa js-wa" href="https://wa.me/56947314722" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<div class="chat-box" id="chatBox" role="dialog" aria-label="Preguntas rápidas">
+  <div class="chat-top">
+    <img src="img/isotipo.svg" alt="">
+    <div><b>Skycommerce</b><span>Preguntas rápidas</span></div>
+    <button id="chatClose" aria-label="Cerrar">×</button>
+  </div>
+  <div class="chat-log" id="chatLog" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+</div>
+
 <script>
-  // Formulario de contacto.
-  // - En Cloudflare (u otro hosting): crea un formulario en formspree.io y pega su ID abajo (ej. "xyzabcd").
-  // - En Netlify: deja FORMSPREE_ID vacío y se usa Netlify Forms automáticamente.
+  // WhatsApp: número y mensaje predeterminado
+  var WA_NUMBER = "56947314722";
+  var WA_TEXT = "Hola, vi la página de Skycommerce y me gustaría conversar sobre mi operación.";
+  var WA_URL = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(WA_TEXT);
+  document.querySelectorAll(".js-wa").forEach(function(a){ a.href = WA_URL; });
+
+  // Chat de preguntas rápidas (respuestas fijas)
+  (function(){
+    var QA=[
+      ["¿Qué hace exactamente el gerente?","Revisa tus números cada semana, ordena stock, compras, despacho, cobranza y atención, y deja rutinas que tu equipo pueda seguir. Se reúne contigo todas las semanas."],
+      ["¿Qué incluye el diagnóstico?","Dos semanas revisando tu operación: inventario, cobranza, pedidos y despacho. Terminas con tus números clave en un tablero y un plan de 90 días."],
+      ["¿Cómo son las 12 semanas?","Semanas 1 a 3: medimos y apagamos incendios. Semanas 4 a 8: instalamos las rutinas con tu equipo. Semanas 9 a 12: tu equipo opera y nosotros supervisamos."],
+      ["¿Qué números van a medir?","16 indicadores en 4 áreas: ventas (ticket, conversión), inventario (quiebres, cobertura), despacho (entregas a tiempo, costo por envío) y finanzas (margen, caja, cobranza)."],
+      ["¿Qué es un playbook?","Un manual simple con los pasos, responsables e indicadores de un proceso, por ejemplo inventario o cobranza. Queda en tu empresa aunque después dejes el servicio."],
+      ["¿Qué pasa si hay un problema grave?","Hay tres niveles de respuesta: menos de 24, 48 o 72 horas, según la gravedad. Los graves los ve el gerente directamente con el dueño."],
+      ["¿Funciona con Shopify o mi ERP?","Sí. Trabajamos sobre lo que ya usas: tu tienda online, tu ERP o tus planillas. Solo recomendamos herramientas nuevas si hace falta."],
+      ["¿Cuánto cuesta?","COO Growth desde $1.200.000 + IVA al mes. COO Scale desde $3.000.000 + IVA al mes. El diagnóstico es un pago único según el tamaño de tu operación."]
+    ];
+    var btn=document.getElementById("chatBtn"), box=document.getElementById("chatBox"), log=document.getElementById("chatLog"), chips=document.getElementById("chips"), started=false;
+    function bubble(t,who){ var d=document.createElement("div"); d.className="bub "+who; d.textContent=t; log.appendChild(d); log.scrollTop=log.scrollHeight; }
+    function renderChips(){
+      QA.forEach(function(q){
+        var b=document.createElement("button"); b.type="button"; b.textContent=q[0];
+        b.addEventListener("click",function(){ bubble(q[0],"me"); setTimeout(function(){ bubble(q[1],"bot"); },250); });
+        chips.appendChild(b);
+      });
+      var a=document.createElement("a"); a.href=WA_URL; a.target="_blank"; a.rel="noopener"; a.textContent="Hablar por WhatsApp"; chips.appendChild(a);
+    }
+    function toggle(open){
+      box.classList.toggle("open",open); btn.setAttribute("aria-expanded",open);
+      if(open && !started){ started=true; bubble("Hola. Elige una pregunta y te respondo al tiro. Si no está la tuya, escríbenos por WhatsApp.","bot"); renderChips(); }
+    }
+    btn.addEventListener("click",function(){ toggle(!box.classList.contains("open")); });
+    document.getElementById("chatClose").addEventListener("click",function(){ toggle(false); btn.focus(); });
+    document.addEventListener("keydown",function(e){ if(e.key==="Escape" && box.classList.contains("open")){ toggle(false); btn.focus(); } });
+  })();
+
+  // Formulario de contacto (Formspree; si FORMSPREE_ID queda vacío, usa Netlify Forms)
   var FORMSPREE_ID = "xyejepgq";
   (function(){
     var f=document.getElementById("f"), msg=document.getElementById("msg");
@@ -655,7 +423,7 @@
       req.then(function(r){ if(!r.ok) throw new Error(r.status);
           var n=(f.nombre.value||"").trim(); msg.textContent="Gracias"+(n?", "+n:"")+". Te escribiremos en menos de 24 horas hábiles."; f.reset(); })
         .catch(function(){
-          msg.textContent="No pudimos enviar el formulario desde esta vista previa. En el sitio publicado funcionará automáticamente."; })
+          msg.textContent="No pudimos enviar el formulario. Escríbenos por WhatsApp al +56 9 4731 4722."; })
         .finally(function(){ msg.classList.add("show"); btn.disabled=false; });
     });
   })();
