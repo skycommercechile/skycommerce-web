@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skycommerce · Gerente de Operaciones como servicio para ecommerce y pymes en Chile</title>
-<meta name="claude:search" content="Sitio web de Skycommerce, gerente de operaciones por suscripción para ecommerce y pymes en Chile. Muestra lo que se ordena antes y después de cada venta, resultados de ejemplo con un gráfico de cascada del margen, clientes, cómo funciona en tres pasos, planes con precios desde, preguntas frecuentes, un chat de preguntas rápidas, botón de WhatsApp y formulario de contacto. Estilo claro, tarjetas blancas con sombra suave sobre fondo gris, azul de marca.">
+<meta name="claude:search" content="Sitio web de Skycommerce, gerente de operaciones por suscripción para ecommerce y pymes en Chile. Muestra lo que se ordena antes y después de cada venta, resultados de ejemplo con un gráfico de cascada del margen, clientes, cómo funciona en tres pasos, quiénes somos con fotos del equipo, preguntas frecuentes, un chat de preguntas rápidas, botón de WhatsApp y formulario de contacto. Estilo claro, tarjetas blancas con sombra suave sobre fondo gris, azul de marca.">
 <meta name="description" content="Tu ecommerce vende. Nosotros ordenamos lo que pasa antes y después de cada venta: stock, caja, despacho y atención. Gerente de operaciones por suscripción en Chile.">
 <meta name="theme-color" content="#F0F2F5">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -193,6 +193,16 @@
   @media(max-width:860px){.wf{grid-template-columns:1fr}}
   @media(max-width:640px){.kpis5{grid-template-columns:1fr 1fr}.model{grid-template-columns:1fr}.imp b{font-size:1.6rem}}
   @media(max-width:380px){.kpis5{grid-template-columns:1fr}}
+
+  /* quienes somos */
+  .people{display:grid;grid-template-columns:repeat(2,minmax(0,320px));gap:18px;justify-content:center}
+  .person{text-align:center;padding:26px 22px}
+  .photo{width:160px;height:160px;border-radius:50%;overflow:hidden;margin:0 auto 14px;background:var(--blue-l);display:grid;place-items:center;box-shadow:0 0 0 4px #fff,0 0 0 6px var(--blue-l)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo span{font-size:2.6rem;font-weight:800;color:var(--blue)}
+  .photo svg{width:64px;height:64px}
+  .person .role{color:var(--blue);font-weight:700;font-size:.9rem;margin:2px 0 8px}
+  @media(max-width:600px){.people{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -214,7 +224,7 @@
     <nav class="links">
       <a href="#impacto">Resultados</a>
       <a href="#como-funciona">Cómo funciona</a>
-      <a href="#planes">Planes</a>
+      <a href="#quienes-somos">Quiénes somos</a>
       <a href="#faq">Preguntas</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -256,8 +266,8 @@
   <div class="wrap">
     <div class="clients" aria-label="Empresas que trabajan con Skycommerce">
         <small>Ya trabajan con nosotros</small>
-        <img class="lg-img" src="img/logo-la-chascona.png" alt="La Chascona Cosmetics" width="77" height="44">
-        <img class="lg-img" src="img/logo-el-cacho-de-la-abuela.png" alt="El cacho de la abuela" width="52" height="44">
+        <img class="lg-img" src="logo-la-chascona.png" alt="La Chascona Cosmetics" width="77" height="44">
+        <img class="lg-img" src="logo-el-cacho-de-la-abuela.png" alt="El cacho de la abuela" width="52" height="44">
       </div>
   </div>
 </section>
@@ -289,22 +299,22 @@
       <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic b"><svg><use href="#i-cash"/></svg></span><b class="up">+35%</b><h3>Margen operacional</h3><p>Ajustamos el modelo de negocio: qué vender, a qué costo y con qué stock.</p></div>
       <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic a"><svg><use href="#i-alert"/></svg></span><b class="down">−50%</b><h3>Errores y reclamos</h3><p>Corregimos las fallas de la operación con procesos simples y responsables claros.</p></div>
       <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic b"><svg><use href="#i-truck"/></svg></span><b class="up">95%</b><h3>Entregas a tiempo</h3><p>Seguimiento de cada pedido y de la cadena logística, de la bodega al cliente.</p></div>
-      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic g"><svg><use href="#i-user"/></svg></span><b class="up">+2</b><h3>Clientes activos</h3><div class="logos"><img class="lg-img" src="img/logo-la-chascona.png" alt="La Chascona Cosmetics" width="63" height="36"><img class="lg-img" src="img/logo-el-cacho-de-la-abuela.png" alt="El cacho de la abuela" width="43" height="36"></div></div>
+      <div class="card imp" style="box-shadow:var(--sh2)"><span class="ic g"><svg><use href="#i-user"/></svg></span><b class="up">+2</b><h3>Clientes activos</h3><div class="logos"><img class="lg-img" src="logo-la-chascona.png" alt="La Chascona Cosmetics" width="63" height="36"><img class="lg-img" src="logo-el-cacho-de-la-abuela.png" alt="El cacho de la abuela" width="43" height="36"></div></div>
     </div>
 
     <div class="card wf" style="box-shadow:var(--sh2);margin-top:20px">
-      <div class="wf-fig" id="wfFig" role="img" aria-label="Gráfico de cascada: el margen mensual pasa de 10,0 a 13,5 millones"><svg id="wf"></svg></div>
+      <div class="wf-fig" id="wfFig" role="img" aria-label="Gráfico de cascada: el margen mensual pasa de 10,0 a 14,7 millones"><svg id="wf"></svg></div>
       <div class="wf-side">
-        <h3>Cómo se paga el servicio</h3>
-        <p style="color:var(--muted);font-size:.95rem">Ejemplo de una tienda que vende $50 millones al mes. El orden en la operación deja más margen que lo que cuesta la mensualidad.</p>
+        <h3>Cómo sube el margen</h3>
+        <p style="color:var(--muted);font-size:.95rem">Ejemplo de una tienda que vende $50 millones al mes. Con la operación en orden, el margen sube mes a mes.</p>
         <ul id="wfList"></ul>
         <p class="disc">Ejemplo ilustrativo en millones de pesos al mes, basado en un cliente tipo. Los resultados de cada empresa dependen de su punto de partida.</p>
       </div>
     </div>
 
     <div class="model">
-      <div><b>Pagas una mensualidad</b>Desde $1.200.000 + IVA, sin sueldo fijo ni finiquito.</div>
-      <div><b>Tienes un gerente con experiencia</b>Más un analista, desde la primera semana.</div>
+      <div><b>Pagas una mensualidad</b>Sin sueldo fijo, finiquito ni meses de búsqueda.</div>
+      <div><b>Tienes un gerente con experiencia</b>Más un jefe de operaciones as a service, desde la primera semana.</div>
       <div><b>Se paga con lo que mejora</b>Menos quiebres, menos costos y más margen cada mes.</div>
     </div>
   </div>
@@ -324,47 +334,24 @@
   </div>
 </section>
 
-<section id="planes">
+<section id="quienes-somos" style="padding-top:8px">
   <div class="wrap">
     <div class="sec-head center">
-      <h2>Planes</h2>
-      <p class="lead">Empiezas con el diagnóstico y sigues con el plan que calce con tu etapa.</p>
+      <h2>Quiénes somos</h2>
+      <p class="lead">El equipo que se suma a tu empresa.</p>
     </div>
-    <div class="plans">
-      <div class="card plan">
-        <h3>Diagnóstico</h3>
-        <p class="for">Para saber dónde se te escapa la plata y el tiempo.</p>
-        <div class="price">Pago único<small>Según el tamaño de tu operación</small></div>
-        <ul><li>Revisión completa en 2 semanas</li><li>Tus números clave en un tablero</li><li>Plan de 90 días</li></ul>
-        <a class="btn btn-s" href="#contacto">Quiero un diagnóstico</a>
+    <div class="people">
+      <div class="card person" style="box-shadow:var(--sh2)">
+        <div class="photo"><img src="jose-luis-pineda.jpg" alt="José Luis Pineda" width="160" height="160"></div>
+        <h3>José Luis Pineda</h3>
+        <p class="role">Gerente de Operaciones</p>
+        <p>Ingeniero Civil Industrial. +25 años en tecnología y operaciones. Ex IBM y Oracle.</p>
       </div>
-      <div class="card plan pop">
-        <span class="tag">Más elegido</span>
-        <h3>COO Growth</h3>
-        <p class="for">Para pymes que ya venden y donde el dueño hace de todo.</p>
-        <div class="price">Desde $1.200.000<small>+ IVA al mes</small></div>
-        <ul><li>Reunión semanal con tu gerente</li><li>Proveedores y despacho bajo control</li><li>Tablero diario y revisión mensual</li></ul>
-        <a class="btn btn-p" href="#contacto">Quiero COO Growth</a>
-      </div>
-      <div class="card plan">
-        <h3>COO Scale</h3>
-        <p class="for">Para operaciones con bodega, equipo propio y temporadas altas.</p>
-        <div class="price">Desde $3.000.000<small>+ IVA al mes</small></div>
-        <ul><li>Todo lo de Growth</li><li>Bodega, despacho y temporada alta</li><li>Supervisión de tu equipo</li></ul>
-        <a class="btn btn-s" href="#contacto">Quiero COO Scale</a>
-      </div>
-    </div>
-    <p class="note">Contratos de 6 a 12 meses. El valor final se confirma después de la primera conversación.</p>
-  </div>
-</section>
-
-<section id="equipo" style="padding-top:8px">
-  <div class="wrap">
-    <div class="card team" style="box-shadow:var(--sh2)">
-      <div class="avatar" aria-hidden="true">JP</div>
-      <div>
-        <h3>Tu gerente: José Luis Pineda</h3>
-        <p>Ingeniero civil industrial, más de 25 años en operaciones y tecnología en Chile y Latinoamérica (IBM, Oracle, TCS, HP). Trabaja cada cuenta junto a un analista.</p>
+      <div class="card person" style="box-shadow:var(--sh2)">
+        <div class="photo"><img src="jefe-de-operaciones.jpg" alt="Diego Pineda Donoso" width="160" height="160"></div>
+        <h3>Diego Pineda Donoso</h3>
+        <p class="role">Jefe de Operaciones as a service</p>
+        <p>Ingeniero Comercial. +5 años de experiencia en fintechs.</p>
       </div>
     </div>
   </div>
@@ -378,7 +365,6 @@
     </div>
     <div class="card faq">
       <details><summary>¿Qué es un gerente de operaciones por suscripción?</summary><p>Un gerente con experiencia que trabaja con tu empresa todas las semanas, sin que tengas que contratarlo a tiempo completo. Pagas una mensualidad según lo que necesitas.</p></details>
-      <details><summary>¿Cuánto cuesta?</summary><p>COO Growth desde $1.200.000 + IVA al mes y COO Scale desde $3.000.000 + IVA al mes. El diagnóstico es un pago único que depende del tamaño de tu operación.</p></details>
       <details><summary>¿Tengo que cambiar mis sistemas?</summary><p>No. Partimos con lo que ya usas: tu tienda online, tu ERP o tus planillas.</p></details>
       <details><summary>¿Cuánto tiempo me tienen que acompañar?</summary><p>Los contratos son de 6 a 12 meses. En 12 semanas tu equipo ya opera con las rutinas instaladas.</p></details>
       <details><summary>¿En qué se diferencia de una consultora?</summary><p>Una consultora entrega un informe. Nosotros nos quedamos y lo hacemos contigo, semana a semana.</p></details>
@@ -423,7 +409,6 @@
       <div>
         <p><a class="u" href="mailto:skycommercechile@gmail.com">skycommercechile@gmail.com</a> · <a class="u js-wa" href="https://wa.me/56947314722" target="_blank" rel="noopener">+56 9 4731 4722</a></p>
         <p style="margin-top:6px"><a class="u" href="privacidad.html">Política de privacidad</a> · © 2026 Skycommerce</p>
-        <p style="margin-top:6px">Precios en pesos chilenos (CLP) + IVA.</p>
       </div>
     </div>
   </div>
@@ -458,8 +443,7 @@
       ["¿Qué números van a medir?","16 indicadores en 4 áreas: ventas (ticket, conversión), inventario (quiebres, cobertura), despacho (entregas a tiempo, costo por envío) y finanzas (margen, caja, cobranza)."],
       ["¿Qué es un playbook?","Un manual simple con los pasos, responsables e indicadores de un proceso, por ejemplo inventario o cobranza. Queda en tu empresa aunque después dejes el servicio."],
       ["¿Qué pasa si hay un problema grave?","Hay tres niveles de respuesta: menos de 24, 48 o 72 horas, según la gravedad. Los graves los ve el gerente directamente con el dueño."],
-      ["¿Funciona con Shopify o mi ERP?","Sí. Trabajamos sobre lo que ya usas: tu tienda online, tu ERP o tus planillas. Solo recomendamos herramientas nuevas si hace falta."],
-      ["¿Cuánto cuesta?","COO Growth desde $1.200.000 + IVA al mes. COO Scale desde $3.000.000 + IVA al mes. El diagnóstico es un pago único según el tamaño de tu operación."]
+      ["¿Funciona con Shopify o mi ERP?","Sí. Trabajamos sobre lo que ya usas: tu tienda online, tu ERP o tus planillas. Solo recomendamos herramientas nuevas si hace falta."]
     ];
     var btn=document.getElementById("chatBtn"), box=document.getElementById("chatBox"), log=document.getElementById("chatLog"), chips=document.getElementById("chips"), started=false;
     function bubble(t,who){ var d=document.createElement("div"); d.className="bub "+who; d.textContent=t; log.appendChild(d); log.scrollTop=log.scrollHeight; }
@@ -483,16 +467,16 @@
 
   // Gráfico de cascada (ejemplo ilustrativo, millones CLP al mes)
   (function(){
-    var D=[["Margen actual",10.0,"t"],["Menos quiebres de stock",2.4,"d"],["Menos liquidaciones",0.8,"d"],["Despacho más barato",0.9,"d"],["Menos devoluciones",0.6,"d"],["Mensualidad Skycommerce",-1.2,"d"],["Margen nuevo",13.5,"t"]];
+    var D=[["Margen actual",10.0,"t"],["Menos quiebres de stock",2.4,"d"],["Menos liquidaciones",0.8,"d"],["Despacho más barato",0.9,"d"],["Menos devoluciones",0.6,"d"],["Margen nuevo",14.7,"t"]];
     var fig=document.getElementById("wfFig"), svg=document.getElementById("wf"), list=document.getElementById("wfList");
     function fmt(v){return (v>0?"+":v<0?"−":"")+"$"+Math.abs(v).toFixed(1).replace(".",",")+" MM";}
     list.innerHTML="";
     D.forEach(function(d){var li=document.createElement("li");var b=document.createElement("b");b.textContent=d[2]==="t"?fmt(d[1]).replace("+",""):fmt(d[1]);if(d[1]<0)b.style.color="var(--red)";else if(d[2]==="d")b.style.color="var(--green)";li.appendChild(b);li.appendChild(document.createTextNode(d[0]));list.appendChild(li);});
-    var short=["Actual","Quiebres","Liquidac.","Despacho","Devoluc.","Mensualidad","Nuevo"], tiny=["Actual","Quieb.","Liq.","Desp.","Dev.","Mens.","Nuevo"];
+    var short=["Actual","Quiebres","Liquidac.","Despacho","Devoluc.","Nuevo"], tiny=["Actual","Quieb.","Liq.","Desp.","Dev.","Nuevo"];
     function draw(){
       var W=fig.clientWidth,H=fig.clientHeight; if(!W) return;
       var narrow=W<520, top=26, bottom=narrow?44:40, left=8, right=8;
-      var max=14.5, n=D.length, gw=(W-left-right)/n, bw=Math.min(56,gw*0.62);
+      var max=16, n=D.length, gw=(W-left-right)/n, bw=Math.min(56,gw*0.62);
       var y=function(v){return top+(H-top-bottom)*(1-v/max);};
       var out="", run=0;
       out+='<line x1="'+left+'" x2="'+(W-right)+'" y1="'+y(0)+'" y2="'+y(0)+'" stroke="#DADDE1"/>';
